@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T17:16:27",
+  "gerado_em": "2026-11-29T17:21:22",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -4435,25 +4435,25 @@
       "campus": "Campus Petrolina (Sede)",
       "email": "sicpnz.srca@univasf.edu.br",
       "endereco": "Av. José de Sá Maniçoba, S/N – Centro – CEP 56304-917, Petrolina-PE",
-      "horario_presencial": "08h às 14h - Segunda e Sexta 08h às 12h - 13h às 17h - Quarta e Quinta"
+      "horario_presencial": null
     },
     {
       "campus": "Campus Ciências Agrárias",
       "email": "siccca.srca@univasf.edu.br",
       "endereco": "Rodovia BR 407, KM 12, Lote 543 – PSNC, S/N – C1, Petrolina-PE",
-      "horario_presencial": "No CCA apenas remoto (servidor lotado em SRN)"
+      "horario_presencial": null
     },
     {
       "campus": "Campus Juazeiro",
       "email": "sicjzr.srca@univasf.edu.br",
       "endereco": "Av. Antônio Carlos Magalhães, Nº 510, Country Club, Juazeiro-BA",
-      "horario_presencial": "08h às 12h - 14h às 18h - Terça e Quinta"
+      "horario_presencial": null
     },
     {
       "campus": "Campus Senhor do Bonfim",
       "email": "sicsbf.srca@univasf.edu.br",
       "endereco": "Rua Tomaz Guimarães, 45, Derba, Senhor do Bonfim-BA",
-      "horario_presencial": "08h às 12h - 13h às 17h - Segunda e Quarta 12h às 16h - 17h às 21h - Quarta e Quinta"
+      "horario_presencial": null
     },
     {
       "campus": "Campus Paulo Afonso",
@@ -4465,7 +4465,7 @@
       "campus": "Campus Serra da Capivara (São Raimundo Nonato)",
       "email": "sicsrn.srca@univasf.edu.br",
       "endereco": "Rua João Ferreira dos Santos, S/N, Bairro Campestre, São Raimundo Nonato-PI",
-      "horario_presencial": "13h às 17h - 18h às 22h - Segunda e Terça 13h às 17h - 18h às 22h - Quinta 08h às 12h - 14h ás 18h - Sexta"
+      "horario_presencial": null
     },
     {
       "campus": "Campus Salgueiro",
@@ -4564,58 +4564,6 @@
       "duracao_dias": 120,
       "inscricao_online": true,
       "url": "https://portais.univasf.edu.br/proae/servicos-proae/auxilio-permanencia"
-    },
-    {
-      "nome": "Bolsa Permanência UNIVASF",
-      "valor": "R$500,00",
-      "criterio": "renda per capita de até um salário minimo e meio",
-      "campi": [
-        "Senhor do Bonfim",
-        "Paulo Afonso",
-        "Serra da Capivara",
-        "Salgueiro"
-      ],
-      "acumula_com": [
-        "Bolsas Acadêmicas como Pibid, Pibic, etc"
-      ],
-      "nao_acumula_com": [
-        "Auxílio Alimentação, Auxílio Transporte, Auxílio Moradia/Residência Estudantil e Bolsa Permanência do MEC"
-      ],
-      "duracao_dias": 120,
-      "inscricao_online": true,
-      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-univasf"
-    },
-    {
-      "nome": "Bolsa Permanência MEC — Indígenas e Quilombolas",
-      "valor": "R$1.400,00",
-      "criterio": null,
-      "campi": [],
-      "acumula_com": [
-        "Restaurante Universitário, PRograma Inclusão Digital,  bolsas  de natureza Acadêmicas e de Extensão como Pibid, Pibic, Pibex etc"
-      ],
-      "nao_acumula_com": [
-        "Bolsa Permanência da UNIVASF, Auxílio Permanência UNIVASF, Auxílio Creche Univasf e Residência Estudantil"
-      ],
-      "duracao_dias": null,
-      "inscricao_online": true,
-      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-mec-indigena-e-quilombola"
-    },
-    {
-      "nome": "Bolsa Permanência MEC — Estudantes de Medicina",
-      "valor": "R$ 700,00",
-      "criterio": null,
-      "campi": [
-        "Paulo Afonso"
-      ],
-      "acumula_com": [
-        "Restaurante Universitário, PRograma Inclusão Digital,  bolsas  de natureza Acadêmicas e de Extensão como Pibid, Pibic, Pibex etc"
-      ],
-      "nao_acumula_com": [
-        "Bolsa Permanência da UNIVASF, Auxílio Permanência UNIVASF, Auxílio Creche Univasf e Residência Estudantil"
-      ],
-      "duracao_dias": null,
-      "inscricao_online": true,
-      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-mec-indigena-e-quilombola"
     }
   ],
   "contatos_setores": {
