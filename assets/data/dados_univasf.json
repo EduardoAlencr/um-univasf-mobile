@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-11-29T17:21:22",
+  "gerado_em": "2026-11-30T21:49:51",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "A Pró-Reitoria de Assistência Estudantil da Univasf divulga o Cronograma de Entrevistas Sociais do PSU 2026 – Campus SENHOR DO BONFIM.",
+      "data": "30/11/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-senhor-do-bonfim"
+    },
     {
       "setor": "PROAE",
       "titulo": "PROAE divulga homologação das inscrições do Programa Bolsa Permanência do MEC – Edital nº 05/2026",
@@ -133,13 +140,6 @@
       "data": "25/09/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/25-09-2026-proae-divulga-resultado-parcial-da-reabertura-do-processo-seletivo-para-residencias-estudantis-2026.2"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "A PROAE disponibiliza formulário para solicitação de transporte, alojamento e acesso ao Restaurante Universitário durante a 19ª SCIENTEX",
-      "data": "22/09/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/22-09-2026-a-proae-disponibiliza-formulario-para-solicitacao-de-transporte-alojamento-e-acesso-ao-restaurante-universitario-durante-a-19a-scientex"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,27 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Comunidade acadêmica pode participar da Avaliação Institucional 2026 da Univasf",
+      "data": "30/11/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/comunidade-academica-pode-participar-da-avaliacao-institucional-2026-da-univasf"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Proae divulga homologação das inscrições para seleção do Programa Bolsa Permanência do MEC",
+      "data": "30/11/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/proae-divulga-homologacao-das-inscricoes-para-selecao-do-programa-bolsa-permanencia-do-mec"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Exposição fotográfica “Nas margens do São Francisco nasceu a beleza” está em cartaz na Reitoria da Univasf",
+      "data": "30/11/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/exposicao-fotografica-201cnas-margens-do-sao-francisco-nasceu-a-beleza201d-esta-em-cartaz-na-reitoria-da-univasf"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Experiências científicas e observação astronômica serão destaques da I Mostra Didático-Científica em Senhor do Bonfim",
       "data": "27/11/2026",
       "resumo": "",
@@ -679,31 +700,10 @@
       "data": "09/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/cemafauna-apresenta-resultados-de-pesquisa-sobre-a-conservacao-de-peixes-do-rio-sao-francisco-em-workshop-de-aquicultura-e-pesca"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Mestrado em Ensino da Univasf oferece 30 vagas para a turma 2027",
-      "data": "09/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/mestrado-em-ensino-da-univasf-oferece-30-vagas-para-a-turma-2027"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Profissionais do HU-Univasf lançam livro sobre Psicologia Hospitalar e Saúde Mental",
-      "data": "09/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/profissionais-do-hu-univasf-lancam-livro-sobre-psicologia-hospitalar-e-saude-mental"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf realiza abertura dos cursos de formação para estudantes quilombolas e ciganos",
-      "data": "06/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-realiza-abertura-dos-cursos-de-formacao-para-estudantes-quilombolas-e-ciganos"
     }
   ],
   "ru_cardapio": {
-    "periodo": "23/nov a 27/nov",
+    "periodo": "30/nov a 4/dez",
     "refeicoes": [
       {
         "dia": "Segunda",
@@ -711,49 +711,19 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Ovos mexidos ao sugo"
+            "prato": "Ovos mexidos com cheiro verde"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Salpicão vegano com lentilhas"
+            "prato": "Soja à primavera"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com tomate"
+            "prato": "Cuscuz temperado"
           },
           {
             "categoria": "Acompanhamento",
             "prato": "Mingau de aveia * ** ***"
-          },
-          {
-            "categoria": "Fruta",
-            "prato": "Banana"
-          },
-          {
-            "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de caju"
-          }
-        ]
-      },
-      {
-        "dia": "Terça",
-        "periodo": "Café da Manhã",
-        "itens": [
-          {
-            "categoria": "Proteína",
-            "prato": "Frango desfiado ao molho"
-          },
-          {
-            "categoria": "Vegetariano",
-            "prato": "Almôndegas de grão de bico ao sugo"
-          },
-          {
-            "categoria": "Acompanhamento",
-            "prato": "Cuscuz refogado com cenoura"
-          },
-          {
-            "categoria": "Acompanhamento",
-            "prato": "Pão com queijo * ** ***"
           },
           {
             "categoria": "Fruta",
@@ -766,24 +736,24 @@
         ]
       },
       {
-        "dia": "Quarta",
+        "dia": "Terça",
         "periodo": "Café da Manhã",
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Cachorro quente"
+            "prato": "Cubos de frango ao sugo"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Hamburguer de soja ao sugo ***"
+            "prato": "Ervilha salteada com azeitona"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz temperado"
+            "prato": "Cuscuz com cheiro verde"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Pão com requeijão* ** ***"
+            "prato": "Pão com queijo * ** ***"
           },
           {
             "categoria": "Fruta",
@@ -792,6 +762,36 @@
           {
             "categoria": "Bebida",
             "prato": "Café / Leite * ** / Suco de manga"
+          }
+        ]
+      },
+      {
+        "dia": "Quarta",
+        "periodo": "Café da Manhã",
+        "itens": [
+          {
+            "categoria": "Proteína",
+            "prato": "Carne louca desfiada"
+          },
+          {
+            "categoria": "Vegetariano",
+            "prato": "Homus de cenoura"
+          },
+          {
+            "categoria": "Acompanhamento",
+            "prato": "Batata doce"
+          },
+          {
+            "categoria": "Acompanhamento",
+            "prato": "Bolo de limão* ** ***"
+          },
+          {
+            "categoria": "Fruta",
+            "prato": "Banana"
+          },
+          {
+            "categoria": "Bebida",
+            "prato": "Café / Leite * ** / Suco de caju"
           }
         ]
       },
@@ -805,23 +805,23 @@
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Omelete de legumes com ervilha ***"
+            "prato": "Lentilha ao sugo"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com cheiro verde"
+            "prato": "Cuscuz com tomate"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Bolo de laranja* ** ***"
+            "prato": "Pão com requeijão* ** ***"
           },
           {
             "categoria": "Fruta",
-            "prato": "Mamão"
+            "prato": "Melão"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de cajá"
+            "prato": "Café / Leite * ** / Suco de acerola"
           }
         ]
       },
@@ -831,23 +831,23 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Carne de sol desfiada e acebolada"
+            "prato": "Carne moída ao sugo"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Nuggets de soja ***"
+            "prato": "Soja refogada"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Macaxeira"
+            "prato": "Cuscuz com ovo"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Chocolate quente* **"
+            "prato": "Chocolate quente*"
           },
           {
             "categoria": "Fruta",
-            "prato": "Melão"
+            "prato": "Mamão"
           },
           {
             "categoria": "Bebida",
@@ -861,43 +861,43 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Frango à parmegiana* ** ***"
+            "prato": "Strogonoff de frango* ** ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Cubos de carne à chinesa"
+            "prato": "Isca de carne com pimentão"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Bolinho de ervilha"
+            "prato": "Quibe de abóbora com lentilha"
           },
           {
             "categoria": "Salada",
-            "prato": "Alface, tomate e manga"
+            "prato": "Alface, acelga e abacaxi"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Arroz c/ açafrão"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz c/ cenoura"
           },
           {
-            "categoria": "Acompanhamento 02",
+            "categoria": "Acompanhamento",
             "prato": "Arroz integral"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Feijão carioca"
+            "categoria": "Acompanhamento",
+            "prato": "Feijão preto"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Macarrão ao sugo ***"
+            "prato": "Purê de batata*"
           },
           {
             "categoria": "Molho",
-            "prato": "Ervas/ Verde"
+            "prato": "Ervas"
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de acerola"
+            "prato": "Suco de abacaxi"
           },
           {
             "categoria": "Sobremesa",
@@ -911,39 +911,39 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Escondidinho de frango* **"
+            "prato": "Frango assado ao molho de maracujá"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Cubos de carne ao molho madeira***"
+            "prato": "Fígado acebolado"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Bife de soja ao molho escuro***"
+            "prato": "Moqueca de banana com grão de bico"
           },
           {
             "categoria": "Salada",
-            "prato": "Batata inglesa, cenoura e chuchu"
+            "prato": "Mix de batatas com cenoura"
           },
           {
-            "categoria": "Acompanhamento 01",
+            "categoria": "Acompanhamento",
             "prato": "Arroz branco"
           },
           {
-            "categoria": "Acompanhamento 02",
+            "categoria": "Acompanhamento",
             "prato": "Arroz integral colorido"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Feijão preto"
+            "categoria": "Acompanhamento",
+            "prato": "Feijão carioca"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Farofa de banana"
+            "prato": "Macarrão ao molho pesto***"
           },
           {
             "categoria": "Molho",
-            "prato": "Tártaro*"
+            "prato": "Verde"
           },
           {
             "categoria": "Bebida",
@@ -951,7 +951,7 @@
           },
           {
             "categoria": "Sobremesa",
-            "prato": "Doce Mariola"
+            "prato": "Doce de Banana"
           }
         ]
       },
@@ -961,35 +961,35 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Cubos de frango empanado***"
+            "prato": "Cubos suino ao molho de laranja"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Estrogonofe de carne * **"
+            "prato": "Bife de panela"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Quibe de abóbora com lentilha ***"
+            "prato": "Lasanha de abobrinha com soja *"
           },
           {
             "categoria": "Salada",
-            "prato": "Alface, cenoura e pepino"
+            "prato": "Alface, tomate e manga"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Arroz c/ ervilha"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz c/milho"
           },
           {
-            "categoria": "Acompanhamento 02",
+            "categoria": "Acompanhamento",
             "prato": "Arroz integral"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Feijão carioca"
+            "categoria": "Acompanhamento",
+            "prato": "Feijão de corda"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Purê misto*"
+            "prato": "Farofa com couve manteiga"
           },
           {
             "categoria": "Molho",
@@ -997,7 +997,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de goiaba"
+            "prato": "Suco de acerola"
           },
           {
             "categoria": "Sobremesa",
@@ -1011,35 +1011,35 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Frango assado"
+            "prato": "Cubos de frango ao shoyu"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Vaca atolada"
+            "prato": "Lasanha à bolonhesa * ***"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Lasanha de soja* ***"
+            "prato": "Bolinho de batata com ervilha***"
           },
           {
             "categoria": "Salada",
-            "prato": "Abóbora, batata doce e vagem"
+            "prato": "Mix de repolhos com cenoura"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Arroz colorido"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz branco"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Arroz integral"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz integral c/ dueto"
           },
           {
-            "categoria": "Acompanhamento 03",
+            "categoria": "Acompanhamento",
             "prato": "Feijão preto"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Macarrão ao molho pesto ***"
+            "prato": "Macarrão ao alho e óleo***"
           },
           {
             "categoria": "Molho",
@@ -1047,11 +1047,11 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de abacaxi"
+            "prato": "Suco de manga"
           },
           {
             "categoria": "Sobremesa",
-            "prato": "Pé de moleque"
+            "prato": "Doce de Leite"
           }
         ]
       },
@@ -1061,35 +1061,35 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Peixe crocante ***"
+            "prato": "Filé de peixe empanado ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Feijoada"
+            "prato": "Isca de carne ao molho escuro"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Moqueca de banana com grão de bico"
+            "prato": "Jardineira de grão de bico e lentilhas"
           },
           {
             "categoria": "Salada",
-            "prato": "Vinagrete"
+            "prato": "Acelga, pepino e cenoura"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Arroz branco"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz colorido"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Arroz integral c/ dueto"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz integral"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Feijão de corda"
+            "categoria": "Acompanhamento",
+            "prato": "Feijão carioca"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Farofa de couve"
+            "prato": "Quibebe"
           },
           {
             "categoria": "Molho",
@@ -1097,7 +1097,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de manga"
+            "prato": "Suco de goiaba"
           },
           {
             "categoria": "Sobremesa",
@@ -1111,43 +1111,43 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Guisado de frango"
+            "prato": "Isca de frango acebolada"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Carne desfiada gratinada* **"
+            "prato": "Cubos de carne ao molho ferrugem"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Tomate recheado com soja ao sugo"
+            "prato": "Charuto de repolho com soja"
           },
           {
             "categoria": "Salada",
-            "prato": "Chuchu, vagem e abóbora"
+            "prato": "Batata inglesa, cenoura e chuchu"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Caldo verde"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz doce*"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Cuscuz com ovo**"
+            "categoria": "Acompanhamento",
+            "prato": "Cuscuz com ovos"
           },
           {
-            "categoria": "Acompanhamento 03",
+            "categoria": "Acompanhamento",
             "prato": "Batata doce"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Torrada***"
+            "prato": "Pão***"
           },
           {
             "categoria": "Molho",
-            "prato": "Agridoce"
+            "prato": "Limão"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de manga"
+            "prato": "Café/Leite* ** / Suco de caju"
           }
         ]
       },
@@ -1157,39 +1157,39 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Salpicão de frango"
+            "prato": "Frango crocante ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Carne xadrez"
+            "prato": "Cachorro quente"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Ervilha salteada com azeitona"
+            "prato": "Omelete de ervilhas ***"
           },
           {
             "categoria": "Salada",
-            "prato": "Alface, tomate e abacaxi"
+            "prato": "Acelga, cenoura e pepino"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Mungunzá* **"
+            "categoria": "Acompanhamento",
+            "prato": "Caldo de feijão com charque/Caldo de feijão"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Macarrão ao alho e óleo ***"
+            "categoria": "Acompanhamento",
+            "prato": "Cuscuz com tomate"
           },
           {
-            "categoria": "Acompanhamento 03",
+            "categoria": "Acompanhamento",
             "prato": "Macaxeira"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Pão***"
+            "prato": "Torrada***"
           },
           {
             "categoria": "Molho",
-            "prato": "Verde"
+            "prato": "Mostarda*"
           },
           {
             "categoria": "Bebida",
@@ -1203,31 +1203,31 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Filé de frango acebolado"
+            "prato": "Bobó de frango"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Lasanha à bolonhesa* ** ***"
+            "prato": "Iscas de carne empanadas***"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Grão de bico refogado"
+            "prato": "Suflê de legumes com lentilhas ***"
           },
           {
             "categoria": "Salada",
-            "prato": "Mix de repolhos e couve refogados"
+            "prato": "Acelga, repolho e cenoura refogados"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Sopa de feijão"
+            "categoria": "Acompanhamento",
+            "prato": "Caldo de macaxeira"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Cuscuz com tomate"
+            "categoria": "Acompanhamento",
+            "prato": "Macarrão ao molho de tomate***"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Cará"
+            "categoria": "Acompanhamento",
+            "prato": "Batata doce"
           },
           {
             "categoria": "Guarnição",
@@ -1235,11 +1235,11 @@
           },
           {
             "categoria": "Molho",
-            "prato": "Ervas"
+            "prato": "Laranja"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de caju"
+            "prato": "Café/Leite* ** / Suco de abacaxi"
           }
         ]
       },
@@ -1249,35 +1249,35 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Cubos suíno ao molho de maracujá"
+            "prato": "Creme de frango * ** ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Bife de panela"
+            "prato": "Assado de panela"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Lentilhas ao molho branco* **"
+            "prato": "Ensopado de repolho com grão de bico"
           },
           {
             "categoria": "Salada",
-            "prato": "Acelga, cenoura e repolho"
+            "prato": "Alface, tomate e acelga"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Creme de abóbora"
+            "categoria": "Acompanhamento",
+            "prato": "Mungunzá * **"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Cuscuz temperado"
+            "categoria": "Acompanhamento",
+            "prato": "Arroz com brócolis"
           },
           {
-            "categoria": "Acompanhamento 03",
+            "categoria": "Acompanhamento",
             "prato": "Batata doce"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Torrada***"
+            "prato": "Pão***"
           },
           {
             "categoria": "Molho",
@@ -1285,7 +1285,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de acerola"
+            "prato": "Café/Leite* ** / Suco de goiaba"
           }
         ]
       },
@@ -1295,43 +1295,43 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Filé de frango acebolado"
+            "prato": "Frango xadrez"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Isca de carne ao molho barbecue"
+            "prato": "Escondidinho de carne moída* **"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Panqueca de soja ao sugo ***"
+            "prato": "Escondidinho de soja *"
           },
           {
             "categoria": "Salada",
-            "prato": "Abobrinha, batata e beterraba"
+            "prato": "Batata doce, batata e abóbora"
           },
           {
-            "categoria": "Acompanhamento 01",
-            "prato": "Canjica* **"
+            "categoria": "Acompanhamento",
+            "prato": "Sopa de legumes ***"
           },
           {
-            "categoria": "Acompanhamento 02",
-            "prato": "Arroz com brócolis"
+            "categoria": "Acompanhamento",
+            "prato": "Cuscuz nordestino** / Cuscuz temperado"
           },
           {
-            "categoria": "Acompanhamento 03",
-            "prato": "Macaxeira"
+            "categoria": "Acompanhamento",
+            "prato": "Cará"
           },
           {
             "categoria": "Guarnição",
-            "prato": "Pão***"
+            "prato": "Torrada***"
           },
           {
             "categoria": "Molho",
-            "prato": "Mostarda*"
+            "prato": "Agridoce"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de goiaba"
+            "prato": "Café/Leite* ** / Suco de manga"
           }
         ]
       }
@@ -4564,6 +4564,58 @@
       "duracao_dias": 120,
       "inscricao_online": true,
       "url": "https://portais.univasf.edu.br/proae/servicos-proae/auxilio-permanencia"
+    },
+    {
+      "nome": "Bolsa Permanência UNIVASF",
+      "valor": "R$500,00",
+      "criterio": "renda per capita de até um salário minimo e meio",
+      "campi": [
+        "Senhor do Bonfim",
+        "Paulo Afonso",
+        "Serra da Capivara",
+        "Salgueiro"
+      ],
+      "acumula_com": [
+        "Bolsas Acadêmicas como Pibid, Pibic, etc"
+      ],
+      "nao_acumula_com": [
+        "Auxílio Alimentação, Auxílio Transporte, Auxílio Moradia/Residência Estudantil e Bolsa Permanência do MEC"
+      ],
+      "duracao_dias": 120,
+      "inscricao_online": true,
+      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-univasf"
+    },
+    {
+      "nome": "Bolsa Permanência MEC — Indígenas e Quilombolas",
+      "valor": "R$1.400,00",
+      "criterio": null,
+      "campi": [],
+      "acumula_com": [
+        "Restaurante Universitário, PRograma Inclusão Digital,  bolsas  de natureza Acadêmicas e de Extensão como Pibid, Pibic, Pibex etc"
+      ],
+      "nao_acumula_com": [
+        "Bolsa Permanência da UNIVASF, Auxílio Permanência UNIVASF, Auxílio Creche Univasf e Residência Estudantil"
+      ],
+      "duracao_dias": null,
+      "inscricao_online": true,
+      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-mec-indigena-e-quilombola"
+    },
+    {
+      "nome": "Bolsa Permanência MEC — Estudantes de Medicina",
+      "valor": "R$ 700,00",
+      "criterio": null,
+      "campi": [
+        "Paulo Afonso"
+      ],
+      "acumula_com": [
+        "Restaurante Universitário, PRograma Inclusão Digital,  bolsas  de natureza Acadêmicas e de Extensão como Pibid, Pibic, Pibex etc"
+      ],
+      "nao_acumula_com": [
+        "Bolsa Permanência da UNIVASF, Auxílio Permanência UNIVASF, Auxílio Creche Univasf e Residência Estudantil"
+      ],
+      "duracao_dias": null,
+      "inscricao_online": true,
+      "url": "https://portais.univasf.edu.br/proae/servicos-proae/bolsa-permanencia-mec-indigena-e-quilombola"
     }
   ],
   "contatos_setores": {
