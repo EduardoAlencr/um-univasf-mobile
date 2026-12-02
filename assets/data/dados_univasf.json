@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T21:49:51",
+  "gerado_em": "2026-12-02T06:22:20",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,34 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Equipamento portátil auxilia no diagnóstico de lesões associadas ao câncer de pele",
+      "data": "01/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/equipamento-portatil-auxilia-no-diagnostico-de-lesoes-associadas-ao-cancer-de-pele"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "19ª Scientex celebra produção acadêmica da Univasf com 123 menções honrosas",
+      "data": "01/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/19a-scientex-celebra-producao-academica-da-univasf-com-123-mencoes-honrosas"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "CEG divulga resultado preliminar da eleição para o Reitorado 2027-2031 da Univasf",
+      "data": "01/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/ceg-divulga-resultado-preliminar-da-eleicao-para-o-reitorado-2027-2031-da-univasf"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "BeeInova e Cemafauna impulsionam a fruticultura irrigada com tecnologia de polinização de precisão",
+      "data": "01/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/beeinova-e-cemafauna-impulsionam-a-fruticultura-irrigada-com-tecnologia-de-polinizacao-de-precisao"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Comunidade acadêmica pode participar da Avaliação Institucional 2026 da Univasf",
       "data": "30/11/2026",
       "resumo": "",
@@ -672,34 +700,6 @@
       "data": "10/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/em-mutirao-realizado-neste-sabado-07-hu-univasf-atendeu-pacientes-que-aguardavam-em-filas-de-espera-do-sus"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf realiza seleção simplificada para professor substituto",
-      "data": "10/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-realiza-selecao-simplificada-para-professor-substituto-3"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Fadesa está credenciada junto ao MEC e MCTI para atuar como fundação de apoio à Univasf",
-      "data": "09/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/fadesa-esta-credenciada-junto-ao-mec-e-mcti-para-atuar-como-fundacao-de-apoio-a-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Pesquisa de Clima Organizacional da Univasf aponta reconhecimento institucional e oportunidades de melhoria no ambiente de trabalho",
-      "data": "09/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/pesquisa-de-clima-organizacional-da-univasf-aponta-reconhecimento-institucional-e-oportunidades-de-melhoria-no-ambiente-de-trabalho"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Cemafauna apresenta resultados de pesquisa sobre a conservação de peixes do Rio São Francisco em workshop de Aquicultura e Pesca",
-      "data": "09/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/cemafauna-apresenta-resultados-de-pesquisa-sobre-a-conservacao-de-peixes-do-rio-sao-francisco-em-workshop-de-aquicultura-e-pesca"
     }
   ],
   "ru_cardapio": {
@@ -2203,6 +2203,16 @@
   "colegiado_cecomp": [
     {
       "colegiado": "CECOMP",
+      "titulo": "Professor do Colegiado de Computação apresenta pesquisa em seminário na Universidade de Jyväskylä, na Finlândia",
+      "url": "https://cecomp.univasf.edu.br/index.php/professor-cecomp-palestra-finlandia/"
+    },
+    {
+      "colegiado": "CECOMP",
+      "titulo": "Ler notícia",
+      "url": "https://cecomp.univasf.edu.br/index.php/professor-cecomp-palestra-finlandia/"
+    },
+    {
+      "colegiado": "CECOMP",
       "titulo": "Software educativo Gerard, criado na UNIVASF, é publicado no Repositório Institucional",
       "url": "https://cecomp.univasf.edu.br/index.php/software-educativo-gerard-criado-na-univasf-e-publicado-no-repositorio-institucional/"
     },
@@ -2220,16 +2230,6 @@
       "colegiado": "CECOMP",
       "titulo": "Ler notícia",
       "url": "https://cecomp.univasf.edu.br/index.php/revista-rica-lanca-primeira-edicao-2026/"
-    },
-    {
-      "colegiado": "CECOMP",
-      "titulo": "Site do CECOMP ganha nova identidade visual e reorganiza acesso às informações do curso",
-      "url": "https://cecomp.univasf.edu.br/index.php/site-do-cecomp-ganha-nova-identidade-visual-e-reorganiza-acesso-as-informacoes-do-curso/"
-    },
-    {
-      "colegiado": "CECOMP",
-      "titulo": "Ler notícia",
-      "url": "https://cecomp.univasf.edu.br/index.php/site-do-cecomp-ganha-nova-identidade-visual-e-reorganiza-acesso-as-informacoes-do-curso/"
     }
   ],
   "itinerario_onibus": {
