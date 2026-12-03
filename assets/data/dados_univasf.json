@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-02T06:22:20",
+  "gerado_em": "2026-12-03T10:52:10",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "PROAE divulga novo cronograma do Edital nº 05/2026 do Programa Bolsa Permanência do MEC",
+      "data": "02/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/02-12-2026-proae-divulga-novo-cronograma-do-edital-no-05-2026-do-programa-bolsa-permanencia-do-mec"
+    },
     {
       "setor": "PROAE",
       "titulo": "A Pró-Reitoria de Assistência Estudantil da Univasf divulga o Cronograma de Entrevistas Sociais do PSU 2026 – Campus SENHOR DO BONFIM.",
@@ -133,13 +140,6 @@
       "data": "28/09/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/28-09-2026-2013-proae-divulga-resultado-final-da-reabertura-do-processo-seletivo-para-residencias-estudantis-2026.2"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "PROAE divulga Resultado Parcial da Reabertura do Processo Seletivo para Residências Estudantis 2026.2",
-      "data": "25/09/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/25-09-2026-proae-divulga-resultado-parcial-da-reabertura-do-processo-seletivo-para-residencias-estudantis-2026.2"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,27 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Revista Dramaturgia em Foco da Univasf  publica edição regular e número especial sobre teatro estadunidense",
+      "data": "02/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/revista-dramaturgia-em-foco-da-univasf-publica-edicao-regular-e-numero-especial-sobre-teatro-estadunidense"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Campus Juazeiro reúne abertura de duas exposições e lançamento de livros nesta sexta-feira (4)",
+      "data": "02/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/campus-juazeiro-reune-abertura-de-duas-exposicoes-e-lancamento-de-livros-nesta-sexta-feira-4"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Univasf lança publicação com indicadores de 44 projetos que somam R$ 246 milhões em recursos externos",
+      "data": "02/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-lanca-publicacao-com-indicadores-de-44-projetos-que-somam-r-246-milhoes-em-recursos-externos"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Equipamento portátil auxilia no diagnóstico de lesões associadas ao câncer de pele",
       "data": "01/12/2026",
       "resumo": "",
@@ -679,27 +700,6 @@
       "data": "12/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/cemafauna-destaca-protagonismo-feminino-na-conservacao-da-caatinga-durante-a-23a-semana-nacional-de-ciencia-e-tecnologia-do-sesc-petrolina"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Estudantes de Ciência da Computação da Univasf se destacam no 3º Hackathon Sertão Salgueiro",
-      "data": "11/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/estudantes-de-ciencia-da-computacao-da-univasf-se-destacam-no-3o-hackathon-sertao-salgueiro"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Proae divulga lista final de solicitações de transporte, alojamento e acesso aos Restaurantes Universitários na 19ª Scientex",
-      "data": "10/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/proae-divulga-lista-final-de-solicitacoes-de-transporte-alojamento-e-acesso-aos-restaurantes-universitarios-na-19a-scientex"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Em mutirão realizado neste sábado (07), HU-Univasf atendeu pacientes que aguardavam em filas de espera do SUS",
-      "data": "10/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/em-mutirao-realizado-neste-sabado-07-hu-univasf-atendeu-pacientes-que-aguardavam-em-filas-de-espera-do-sus"
     }
   ],
   "ru_cardapio": {
