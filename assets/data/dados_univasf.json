@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-03T10:52:10",
+  "gerado_em": "2026-12-04T17:34:16",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "PROAE autoriza o pagamento de 94 novos Auxílios Inclusão Digital — Edital 03/2024",
+      "data": "04/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/04-12-2026-2013-proae-autoriza-o-pagamento-de-94-novos-auxilios-inclusao-digital-2014-edital-03-2024"
+    },
     {
       "setor": "PROAE",
       "titulo": "PROAE divulga novo cronograma do Edital nº 05/2026 do Programa Bolsa Permanência do MEC",
@@ -133,13 +140,6 @@
       "data": "09/10/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/09-10-2026-proae-abre-selecao-para-auxilio-financeiro-do-promisaes-2026"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "PROAE divulga Resultado Final da Reabertura do Processo Seletivo para Residências Estudantis 2026.2",
-      "data": "28/09/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/28-09-2026-2013-proae-divulga-resultado-final-da-reabertura-do-processo-seletivo-para-residencias-estudantis-2026.2"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,27 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Mutirão na Policlínica do HU-Univasf oferecerá atendimento gratuito para prevenção ao câncer de pele neste sábado (5)",
+      "data": "04/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/mutirao-na-policlinica-do-hu-univasf-oferecera-atendimento-gratuito-para-prevencao-ao-cancer-de-pele-neste-sabado-5"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Professora da Universidad del Tolima participa de mobilidade acadêmica internacional na Univasf",
+      "data": "03/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/professora-da-universidad-del-tolima-participa-de-mobilidade-academica-internacional-na-univasf"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Defesa de memorial para promoção de professora de Ciências Biológicas à classe de Titular acontece na segunda-feira (7)",
+      "data": "03/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/defesa-de-memorial-para-promocao-de-professora-de-ciencias-biologicas-a-classe-de-titular-acontece-na-segunda-feira-7"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Revista Dramaturgia em Foco da Univasf  publica edição regular e número especial sobre teatro estadunidense",
       "data": "02/12/2026",
       "resumo": "",
@@ -679,27 +700,6 @@
       "data": "13/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/comissao-eleitoral-homologa-inscricao-de-chapa-unica-para-eleicao-do-reitorado-2027-2031-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Projeto DANT lança guia temático Proteção e Saúde da Mulher no Campo",
-      "data": "13/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/projeto-dant-lanca-guia-tematico-protecao-e-saude-da-mulher-no-campo"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf promove curso sobre patrimônio genético, conhecimento tradicional e uso do SisGen",
-      "data": "12/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-promove-curso-sobre-patrimonio-genetico-conhecimento-tradicional-e-uso-do-sisgen"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Cemafauna destaca protagonismo feminino na conservação da Caatinga durante a 23ª Semana Nacional de Ciência e Tecnologia do Sesc Petrolina",
-      "data": "12/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/cemafauna-destaca-protagonismo-feminino-na-conservacao-da-caatinga-durante-a-23a-semana-nacional-de-ciencia-e-tecnologia-do-sesc-petrolina"
     }
   ],
   "ru_cardapio": {
