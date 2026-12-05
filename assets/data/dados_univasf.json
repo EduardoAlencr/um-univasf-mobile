@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T17:34:16",
+  "gerado_em": "2026-12-05T17:37:55",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,20 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Experiência da Ciranda Infantil Ana Primavesi é apresentada no XI Congresso Latino-Americano de Agroecologia, no Chile",
+      "data": "04/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/experiencia-da-ciranda-infantil-ana-primavesi-e-apresentada-no-xi-congresso-latino-americano-de-agroecologia-no-chile"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Proae autoriza o pagamento de 94 novos Auxílios Inclusão Digital",
+      "data": "04/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/proae-autoriza-o-pagamento-de-94-novos-auxilios-inclusao-digital"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Mutirão na Policlínica do HU-Univasf oferecerá atendimento gratuito para prevenção ao câncer de pele neste sábado (5)",
       "data": "04/12/2026",
       "resumo": "",
@@ -686,20 +700,6 @@
       "data": "16/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/projeto-do-hu-univasf-aprovado-em-edital-nacional-participa-de-seminario-da-rede-hu"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Informe sobre corpo encontrado no Campus Juazeiro",
-      "data": "14/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/informe-sobre-corpo-encontrado-no-campus-juazeiro"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Comissão Eleitoral homologa inscrição de chapa única para eleição do Reitorado 2027-2031 da Univasf",
-      "data": "13/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/comissao-eleitoral-homologa-inscricao-de-chapa-unica-para-eleicao-do-reitorado-2027-2031-da-univasf"
     }
   ],
   "ru_cardapio": {
