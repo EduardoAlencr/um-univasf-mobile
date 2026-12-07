@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06T17:35:38",
+  "gerado_em": "2026-12-07T22:19:51",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,13 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Projetos do HU-Univasf são reconhecidos na Jornada HU Brasil 2026",
+      "data": "07/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/projetos-do-hu-univasf-sao-reconhecidos-na-jornada-hu-brasil-2026"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Experiência da Ciranda Infantil Ana Primavesi é apresentada no XI Congresso Latino-Americano de Agroecologia, no Chile",
       "data": "04/12/2026",
       "resumo": "",
@@ -693,13 +700,6 @@
       "data": "16/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/mais-de-mil-trabalhos-academicos-serao-apresentados-na-19a-scientex"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Projeto do HU-Univasf aprovado em edital nacional participa de seminário da Rede HU+",
-      "data": "16/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/projeto-do-hu-univasf-aprovado-em-edital-nacional-participa-de-seminario-da-rede-hu"
     }
   ],
   "ru_cardapio": {
@@ -2203,6 +2203,16 @@
   "colegiado_cecomp": [
     {
       "colegiado": "CECOMP",
+      "titulo": "Software desenvolvido em TCC de Engenharia da Computação da Univasf recebe registro no INPI",
+      "url": "https://cecomp.univasf.edu.br/index.php/software-desenvolvido-em-tcc-de-engenharia-da-computacao-da-univasf-recebe-registro-no-inpi/"
+    },
+    {
+      "colegiado": "CECOMP",
+      "titulo": "Ler notícia",
+      "url": "https://cecomp.univasf.edu.br/index.php/software-desenvolvido-em-tcc-de-engenharia-da-computacao-da-univasf-recebe-registro-no-inpi/"
+    },
+    {
+      "colegiado": "CECOMP",
       "titulo": "Professor do Colegiado de Computação apresenta pesquisa em seminário na Universidade de Jyväskylä, na Finlândia",
       "url": "https://cecomp.univasf.edu.br/index.php/professor-cecomp-palestra-finlandia/"
     },
@@ -2220,16 +2230,6 @@
       "colegiado": "CECOMP",
       "titulo": "Ler notícia",
       "url": "https://cecomp.univasf.edu.br/index.php/software-educativo-gerard-criado-na-univasf-e-publicado-no-repositorio-institucional/"
-    },
-    {
-      "colegiado": "CECOMP",
-      "titulo": "Revista RICA, criada a partir de iniciativa de docentes do CECOMP, lança primeira edição",
-      "url": "https://cecomp.univasf.edu.br/index.php/revista-rica-lanca-primeira-edicao-2026/"
-    },
-    {
-      "colegiado": "CECOMP",
-      "titulo": "Ler notícia",
-      "url": "https://cecomp.univasf.edu.br/index.php/revista-rica-lanca-primeira-edicao-2026/"
     }
   ],
   "itinerario_onibus": {
@@ -4427,6 +4427,7 @@
     ]
   },
   "avisos_siga": [
+    "ATENÇÃO! CADERNETAS ELETRÔNICAS REABERTAS PARA REGISTRO — - As cadernetas eletrônicas dos períodos 2020.2 até 2026.1 estão disponíveis para possíveis alterações até o dia14/12/2026.",
     "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 11/12/2026 - Oferta de componentes para o período 2026.1 pelas Coordenações de curso no SIG@.",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
