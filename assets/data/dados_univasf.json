@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-07T22:19:51",
+  "gerado_em": "2026-12-08T21:02:02",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "PROAE divulga Resultado Parcial do Processo Seletivo do Programa Bolsa Permanência do MEC – Edital nº 05/2026",
+      "data": "08/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/07-12-2026-2013-proae-divulga-resultado-parcial-do-processo-seletivo-do-programa-bolsa-permanencia-do-mec-2013-edital-no-05-2026"
+    },
     {
       "setor": "PROAE",
       "titulo": "PROAE autoriza o pagamento de 94 novos Auxílios Inclusão Digital — Edital 03/2024",
@@ -133,13 +140,6 @@
       "data": "09/10/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/09-10-2026-proae-amplia-acesso-temporario-aos-restaurantes-universitarios-com-inclusao-de-21-novos-estudantes-do-cadunico"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "PROAE abre seleção para auxílio financeiro do PROMISAES 2026.",
-      "data": "09/10/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/09-10-2026-proae-abre-selecao-para-auxilio-financeiro-do-promisaes-2026"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,27 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Univasf e Funasa lançam parceria de R$ 35,3 milhões para levar água tratada a 150 comunidades do Norte e do Nordeste",
+      "data": "08/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-e-funasa-lancam-parceria-de-r-35-3-milhoes-para-levar-agua-tratada-a-150-comunidades-do-norte-e-do-nordeste"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Tecnologias para comunicação de pacientes e irrigação rendem 1º e 3º lugares a estudantes da Univasf em competição nacional",
+      "data": "08/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/tecnologias-para-comunicacao-de-pacientes-e-irrigacao-rendem-1o-e-3o-lugares-a-estudantes-da-univasf-em-competicao-nacional"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Proae divulga resultado parcial do Processo Seletivo do Programa Bolsa Permanência do MEC",
+      "data": "08/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/proae-divulga-resultado-parcial-do-processo-seletivo-do-programa-bolsa-permanencia-do-mec-1"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Projetos do HU-Univasf são reconhecidos na Jornada HU Brasil 2026",
       "data": "07/12/2026",
       "resumo": "",
@@ -679,27 +700,6 @@
       "data": "17/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/univasf-participa-do-1o-encontro-estadual-de-popularizacao-da-ciencia-de-pernambuco-pop-ciencia-pe"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Sibi da Univasf realiza Campanha do Perdão das Bibliotecas até 11 de dezembro",
-      "data": "17/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/sibi-da-univasf-realiza-campanha-do-perdao-das-bibliotecas-ate-11-de-dezembro"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf alcança Nível 3 – Integrado (Pleno) no Modelo de Maturidade em Integridade Pública da CGU",
-      "data": "16/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-alcanca-nivel-3-2013-integrado-pleno-no-modelo-de-maturidade-em-integridade-publica-da-cgu"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Mais de mil trabalhos acadêmicos serão apresentados na 19ª Scientex",
-      "data": "16/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/mais-de-mil-trabalhos-academicos-serao-apresentados-na-19a-scientex"
     }
   ],
   "ru_cardapio": {
