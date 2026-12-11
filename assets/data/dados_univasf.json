@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T23:48:42",
+  "gerado_em": "2026-12-11T02:11:52",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -142,6 +142,153 @@
       "url": "https://portais.univasf.edu.br/proae/noticias/09-10-2026-proae-amplia-acesso-temporario-aos-restaurantes-universitarios-com-inclusao-de-21-novos-estudantes-do-cadunico"
     },
     {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado da Classificação Final de Estudantes - Edital AFIRMASUS/Univasf",
+      "data": "30/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-da-classificacao-final-de-estudantes-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado da Classificação Parcial de Estudantes - Edital AFIRMASUS/Univasf",
+      "data": "26/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-da-classificacao-parcial-de-estudantes-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado Final das Inscrições Homologadas para Cotutor, Preceptor e Orientador de Serviço - Edital AFIRMASUS/Univasf",
+      "data": "23/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-final-das-inscricoes-homologadas-para-cotutor-preceptor-e-orientador-de-servico-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado Parcial das Inscrições Homologadas para Cotutor, Preceptor e Orientador de Serviço - Edital AFIRMASUS/Univasf",
+      "data": "19/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-parcial-das-inscricoes-homologadas-para-cotutor-preceptor-e-orientador-de-servico-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Final do Edital Rede STEAM Bahia",
+      "data": "16/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-final-do-edital-rede-steam-bahia"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "DIVULGAÇÃO DO CRONOGRAMA DE ENTREVISTAS  DO EDITAL AFIRMASUS/UNIVASF",
+      "data": "16/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-cronograma-de-entrevistas-do-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado Final das Inscrições Homologadas do Edital AFIRMASUS/UNIVASF",
+      "data": "08/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-final-das-inscricoes-homologadas-do-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Seleção de Cotutor, Preceptor e Orientador de Serviço - AFIRMASUS/Univasf",
+      "data": "04/10/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/selecao-de-cotutor-preceptor-e-orientador-de-servico-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação do Resultado Parcial das Inscrições Homologadas do Edital AFIRMASUS/UNIVASF",
+      "data": "30/09/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-do-resultado-parcial-das-inscricoes-homologadas-do-edital-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Parcial do Edital Rede STEAM Bahia",
+      "data": "28/09/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-parcial-do-edital-rede-steam-bahia"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Seleção de Estudantes Bolsistas e Voluntários - AFIRMASUS/Univasf",
+      "data": "18/09/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/selecao-de-estudantes-bolsistas-e-voluntarios-afirmasus-univasf"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Seleção de Bolsista e Voluntários de Iniciação à Extensão - Rede STEAM Bahia",
+      "data": "15/09/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/selecao-de-bolsista-e-voluntarios-de-iniciacao-a-extensao-rede-steam-bahia"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Final do Edital REDE INOVA HU+ 01/2026 – BOLSAS HU+",
+      "data": "26/08/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-final-do-edital-rede-inova-hu-01-2026-2013-bolsas-hu"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Parcial do Edital REDE INOVA HU+ 01/2026 – BOLSAS HU+",
+      "data": "21/08/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-parcial-do-edital-rede-inova-hu-01-2026-2013-bolsas-hu"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Seleção de Bolsistas de Iniciação à Extensão – Projeto REDE Inova HU+",
+      "data": "20/07/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/selecao-de-bolsistas-de-iniciacao-a-extensao-2013-projeto-rede-inova-hu"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Divulgação dos Editais PROEX/MIR Nº 03 e 04/2026",
+      "data": "01/07/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/divulgacao-dos-editais-proex-mir-no-03-e-04-2026"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Final do Edital PIBEX/PROEX N.º01/2026",
+      "data": "04/05/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-final-do-edital-pibex-proex-n-o01-2026"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado dos Recursos do Edital PIBEX/PROEX N.º01/2026",
+      "data": "04/05/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-dos-recursos-do-edital-pibex-proex-n-o01-2026"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "Resultado Parcial do Edital PIBEX/PROEX N.º01/2026",
+      "data": "28/04/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/resultado-parcial-do-edital-pibex-proex-n-o01-2026"
+    },
+    {
+      "setor": "PROEX",
+      "titulo": "EDITAL PIBEX/PROEX Nº 01/2026",
+      "data": "19/04/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proex/edital-pibex-proex-no-01-2026"
+    },
+    {
+      "setor": "PROEN",
+      "titulo": "CHAMADA PARA E-BOOK: Núcleos Temáticos da Univasf: inovação curricular, interdisciplinaridade e integração entre ensino, pesquisa e extensão",
+      "data": "10/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proen/noticias/chamada_ebook_nucleos_tematicos_layout_proen.pdf/view"
+    },
+    {
       "setor": "PROEN",
       "titulo": "Nota da Proen sobre as colações de grau em gabinete para os cursos de graduação presencial e EAD no semestre 2026.1",
       "data": "09/09/2026",
@@ -275,11 +422,18 @@
       "url": "https://portais.univasf.edu.br/proen/noticias/edital-e-book-proen-1-1.pdf/view"
     },
     {
-      "setor": "PROEN",
-      "titulo": "UNEB - Edital Mobilidade Discente INTERINSTITUCIONAL",
-      "data": "04/07/2025",
+      "setor": "UNIVASF",
+      "titulo": "Observatório das Políticas Afirmativas Raciais (Opará) lança Painel de Equidade Racial Eleitoral",
+      "data": "10/12/2026",
       "resumo": "",
-      "url": "https://portais.univasf.edu.br/proen/noticias/edital_074_2025_aviso_110_2025_mobilidade_discente_interinstitucional-publicado-1.pdf/view"
+      "url": "https://portais.univasf.edu.br/noticias/observatorio-das-politicas-afirmativas-raciais-opara-lanca-painel-de-equidade-racial-eleitoral"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "III Sanea Brasil debateu na Univasf desafios e perspectivas para o saneamento rural no País",
+      "data": "10/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/iii-sanea-brasil-debateu-na-univasf-desafios-e-perspectivas-para-o-saneamento-rural-no-pais"
     },
     {
       "setor": "UNIVASF",
@@ -546,20 +700,6 @@
       "data": "19/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/univasf-fortalece-politicas-afirmativas-e-combate-ao-racismo-com-criacao-de-nova-pro-reitoria"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Comissão Eleitoral Geral realiza entrevista pública com a chapa candidata à Reitoria e Vice-Reitoria da Univasf",
-      "data": "18/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/comissao-eleitoral-geral-realiza-entrevista-publica-com-a-chapa-candidata-a-reitoria-e-vice-reitoria-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Programa Bolsa Permanência está com inscrições abertas para estudantes indígenas e quilombolas",
-      "data": "18/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/programa-bolsa-permanencia-esta-com-inscricoes-abertas-para-estudantes-indigenas-e-quilombolas"
     }
   ],
   "ru_cardapio": {
