@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-11T02:11:52",
+  "gerado_em": "2026-12-12T02:00:38",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "PROAE prorroga prazo para interposição de recursos do Processo Seletivo do Programa Bolsa Permanência do MEC – Edital nº 05/2026",
+      "data": "11/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/10-12-2026-2013-proae-prorroga-prazo-para-interposicao-de-recursos-do-processo-seletivo-do-programa-bolsa-permanencia-do-mec-2013-edital-no-05-2026"
+    },
     {
       "setor": "PROAE",
       "titulo": "PROAE divulga Resultado Parcial do Processo Seletivo do Programa Bolsa Permanência do MEC – Edital nº 05/2026",
@@ -133,13 +140,6 @@
       "data": "20/10/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/20-10-2026-a-proae-informa-sobre-o-ajuste-do-itinerario-nesta-terca-feira-do-transporte-estudantil"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "PROAE amplia acesso temporário aos Restaurantes Universitários com inclusão de 21 novos estudantes do CadÚnico",
-      "data": "09/10/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/09-10-2026-proae-amplia-acesso-temporario-aos-restaurantes-universitarios-com-inclusao-de-21-novos-estudantes-do-cadunico"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,20 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Univasf realiza lançamento oficial da Fadesa e inaugura Hub Sustenta Tech no Campus Ciências Agrárias",
+      "data": "11/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-realiza-lancamento-oficial-da-fadesa-e-inaugura-hub-sustenta-tech-no-campus-ciencias-agrarias"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Univasf oferta o primeiro doutorado pelo Pronera no Brasil",
+      "data": "11/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-oferta-o-primeiro-doutorado-pelo-pronera-no-brasil"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Observatório das Políticas Afirmativas Raciais (Opará) lança Painel de Equidade Racial Eleitoral",
       "data": "10/12/2026",
       "resumo": "",
@@ -686,20 +700,6 @@
       "data": "23/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/cemafauna-abre-30-vagas-para-monitores-voluntarios-da-colonia-de-ferias-ceminha-verao-2027"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Estudantes de Medicina Veterinária da Univasf participam do Dia D da Campanha de Vacinação Antirrábica para cães e gatos em Petrolina",
-      "data": "19/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/estudantes-de-medicina-veterinaria-da-univasf-participam-do-dia-d-da-campanha-de-vacinacao-antirrabica-para-caes-e-gatos-em-petrolina"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf fortalece políticas afirmativas e combate ao racismo com criação de nova Pró-Reitoria",
-      "data": "19/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-fortalece-politicas-afirmativas-e-combate-ao-racismo-com-criacao-de-nova-pro-reitoria"
     }
   ],
   "ru_cardapio": {
