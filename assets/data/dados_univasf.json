@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-14T00:20:55",
+  "gerado_em": "2026-12-15T05:56:30",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,20 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Univasf firma Termo de Execução Descentralizada (TED) no valor de R$ 5 milhões para a implantação de 160 Sisteminhas em Pernambuco",
+      "data": "14/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-firma-termo-de-execucao-descentralizada-ted-no-valor-de-r-5-milhoes-para-a-implantacao-de-160-sisteminhas-em-pernambuco"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "HU-Univasf vai promover Cantata Natalina na próxima segunda-feira (14)",
+      "data": "14/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/hu-univasf-vai-promover-cantata-natalina-na-proxima-segunda-feira-14"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Univasf realiza lançamento oficial da Fadesa e inaugura Hub Sustenta Tech no Campus Ciências Agrárias",
       "data": "11/12/2026",
       "resumo": "",
@@ -686,20 +700,6 @@
       "data": "24/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/univasf-promove-curso-sobre-protecao-de-dados-para-profissionais-de-saude-de-dormentes-pe"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf divulga resultado da segunda etapa e convoca classificados para matrícula presencial do PS-PVO 2027",
-      "data": "23/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-divulga-resultado-da-segunda-etapa-e-convoca-classificados-para-matricula-presencial-do-ps-pvo-2027"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Cemafauna abre 30 vagas para monitores voluntários da Colônia de Férias Ceminha Verão 2027",
-      "data": "23/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/cemafauna-abre-30-vagas-para-monitores-voluntarios-da-colonia-de-ferias-ceminha-verao-2027"
     }
   ],
   "ru_cardapio": {
@@ -4427,7 +4427,7 @@
     ]
   },
   "avisos_siga": [
-    "ATENÇÃO! CADERNETAS ELETRÔNICAS REABERTAS PARA REGISTRO — - As cadernetas eletrônicas dos períodos 2020.2 até 2026.1 estão disponíveis para possíveis alterações até o dia14/12/2026.",
+    "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
   "srca_contatos": [
