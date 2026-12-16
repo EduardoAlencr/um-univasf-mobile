@@ -1,6 +1,20 @@
 {
-  "gerado_em": "2026-12-15T05:56:30",
+  "gerado_em": "2026-12-16T04:00:31",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "RETIFICAÇÃO – RESULTADO PARCIAL E  REABERTURA  DO PRAZO DE RECURSOS DO PROGRAMA BOLSA PERMANÊNCIA DO MEC (PBP) Edital nº 05/2026 – PROAE/UNIVASF",
+      "data": "15/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/15-12-2026-2013-a-proae-divulga-resultado-final-do-processo-seletivo-do-programa-bolsa-permanencia-do-mec-edital-no-05-2026"
+    },
+    {
+      "setor": "PROAE",
+      "titulo": "INFORMATIVO PROAE – FUNCIONAMENTO DOS RESTAURANTES UNIVERSITÁRIOS (RECESSO 2026/2027)",
+      "data": "15/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/15-12-2026-informativo-proae-2013-funcionamento-dos-restaurantes-universitarios-recesso-2026-2027"
+    },
     {
       "setor": "PROAE",
       "titulo": "PROAE prorroga prazo para interposição de recursos do Processo Seletivo do Programa Bolsa Permanência do MEC – Edital nº 05/2026",
@@ -128,18 +142,11 @@
       "url": "https://portais.univasf.edu.br/proae/noticias/26-10-2026-proae-reabre-inscricoes-para-selecao-do-promisaes-2026-e-divulga-novo-cronograma"
     },
     {
-      "setor": "PROAE",
-      "titulo": "A Pró-Reitoria de Assistência Estudantil da Univasf divulga o Cronograma de Entrevistas Sociais do PSU 2026 – Campus PETROLINA",
-      "data": "23/10/2026",
+      "setor": "PROEX",
+      "titulo": "Prorrogação dos Projetos de Pernambuco aprovados com bolsa",
+      "data": "15/12/2026",
       "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/22-10-2026-a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-petrolina"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "A PROAE Informa Sobre o Ajuste do Itinerário, nesta Terça-feira, do Transporte Estudantil",
-      "data": "20/10/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/20-10-2026-a-proae-informa-sobre-o-ajuste-do-itinerario-nesta-terca-feira-do-transporte-estudantil"
+      "url": "https://portais.univasf.edu.br/proex/prorrogacao-dos-projetos-de-pernambuco-aprovados-com-bolsa"
     },
     {
       "setor": "PROEX",
@@ -273,13 +280,6 @@
       "data": "28/04/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proex/resultado-parcial-do-edital-pibex-proex-n-o01-2026"
-    },
-    {
-      "setor": "PROEX",
-      "titulo": "EDITAL PIBEX/PROEX Nº 01/2026",
-      "data": "19/04/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proex/edital-pibex-proex-no-01-2026"
     },
     {
       "setor": "PROEN",
@@ -420,6 +420,27 @@
       "data": "25/07/2025",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proen/noticias/edital-e-book-proen-1-1.pdf/view"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Professor da Univasf recebe título de Cidadão Petrolinense e Medalha de Honra ao Mérito Legislativo Dom Malan",
+      "data": "15/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/professor-da-univasf-recebe-titulo-de-cidadao-petrolinense-e-medalha-de-honra-ao-merito-legislativo-dom-malan"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Doutorado em Agroecologia e Desenvolvimento Territorial pelo Pronera está com inscrições abertas na Univasf",
+      "data": "15/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/doutorado-em-agroecologia-e-desenvolvimento-territorial-pelo-pronera-esta-com-inscricoes-abertas-na-univasf"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Univasf tem curso de Psicologia com nota máxima e Administração com conceito 4 no Enade 2025",
+      "data": "15/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-tem-curso-de-psicologia-com-nota-maxima-e-administracao-com-conceito-4-no-enade-2025"
     },
     {
       "setor": "UNIVASF",
@@ -679,27 +700,6 @@
       "data": "24/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/ceg-realiza-ate-quinta-feira-26-eleicao-simulada-para-testar-sistema-de-votacao-para-escolha-do-novo-reitorado-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "19ª Scientex começa nesta quarta-feira (25) com conferência do presidente do CNPq",
-      "data": "24/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/19a-scientex-comeca-nesta-quarta-feira-25-com-conferencia-do-presidente-do-cnpq"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Nota de Pesar – Falecimento do professor Eduard Montgomery",
-      "data": "24/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/nota-de-pesar-2013-falecimento-do-professor-eduard-montgomery"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf promove curso sobre proteção de dados para profissionais de saúde de Dormentes (PE)",
-      "data": "24/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-promove-curso-sobre-protecao-de-dados-para-profissionais-de-saude-de-dormentes-pe"
     }
   ],
   "ru_cardapio": {
@@ -4428,6 +4428,7 @@
   },
   "avisos_siga": [
     "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
+    "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 23/12/2026 - Oferta de componentes para o período 2026.1 pelas Coordenações de curso no SIG@.",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
   "srca_contatos": [
