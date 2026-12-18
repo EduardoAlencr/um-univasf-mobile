@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-17T15:31:01",
+  "gerado_em": "2026-12-18T15:30:45",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "Serviço de almoço mantido no Campus CCA",
+      "data": "18/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/18-12-2026-servico-de-almoco-mantido-no-campus-cca"
+    },
     {
       "setor": "PROAE",
       "titulo": "RETIFICAÇÃO – RESULTADO PARCIAL E  REABERTURA  DO PRAZO DE RECURSOS DO PROGRAMA BOLSA PERMANÊNCIA DO MEC (PBP) Edital nº 05/2026 – PROAE/UNIVASF",
@@ -135,11 +142,11 @@
       "url": "https://portais.univasf.edu.br/proae/noticias/27-10-2026-19a-scientex-2013-lista-preliminar-de-solicitacao-de-transporte-alojamento-e-de-acesso-ao-restaurante-universitario"
     },
     {
-      "setor": "PROAE",
-      "titulo": "PROAE reabre inscrições para seleção do PROMISAES 2026 e divulga novo cronograma",
-      "data": "26/10/2026",
+      "setor": "PROEX",
+      "titulo": "Liberação de envio dos relatórios finais PIBEX 2026.",
+      "data": "17/12/2026",
       "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/26-10-2026-proae-reabre-inscricoes-para-selecao-do-promisaes-2026-e-divulga-novo-cronograma"
+      "url": "https://portais.univasf.edu.br/proex/liberacao-de-envio-dos-relatorios-finais-pibex-2026"
     },
     {
       "setor": "PROEX",
@@ -273,13 +280,6 @@
       "data": "04/05/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proex/resultado-dos-recursos-do-edital-pibex-proex-n-o01-2026"
-    },
-    {
-      "setor": "PROEX",
-      "titulo": "Resultado Parcial do Edital PIBEX/PROEX N.º01/2026",
-      "data": "28/04/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proex/resultado-parcial-do-edital-pibex-proex-n-o01-2026"
     },
     {
       "setor": "PROEN",
@@ -420,6 +420,13 @@
       "data": "25/07/2025",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proen/noticias/edital-e-book-proen-1-1.pdf/view"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Reitor da Univasf e gestores do HU-Univasf visitam obras do novo Hospital Universitário em Paulo Afonso",
+      "data": "18/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/reitor-da-univasf-e-gestores-do-hu-univasf-visitam-obras-do-novo-hospital-universitario-em-paulo-afonso"
     },
     {
       "setor": "UNIVASF",
@@ -693,17 +700,10 @@
       "data": "25/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/candidatos-da-chapa-1-ao-reitorado-2027-2031apresentam-propostas-em-entrevista-publica-promovida-pela-ceg"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf tem reportagem premiada na I Mostra de Jornalismo das Universidades Federais",
-      "data": "25/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-tem-reportagem-premiada-na-i-mostra-de-jornalismo-das-universidades-federais"
     }
   ],
   "ru_cardapio": {
-    "periodo": "30/nov a 4/dez",
+    "periodo": "14/dez a 18/dez",
     "refeicoes": [
       {
         "dia": "Segunda",
@@ -711,7 +711,7 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Ovos mexidos com cheiro verde"
+            "prato": "Ovos mexidos temperados"
           },
           {
             "categoria": "Vegetariano",
@@ -731,7 +731,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de goiaba"
+            "prato": "Café / Leite * ** / Suco de abacaxi"
           }
         ]
       },
@@ -741,15 +741,15 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Cubos de frango ao sugo"
+            "prato": "Coxa e sobrecoxa ao sugo"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Ervilha salteada com azeitona"
+            "prato": "Ervilha salteada com azeitona e orégano"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com cheiro verde"
+            "prato": "Cuscuz com tomate"
           },
           {
             "categoria": "Acompanhamento",
@@ -757,7 +757,7 @@
           },
           {
             "categoria": "Fruta",
-            "prato": "Melancia"
+            "prato": "Banana"
           },
           {
             "categoria": "Bebida",
@@ -771,11 +771,11 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Carne louca desfiada"
+            "prato": "Carne moída com manjericão"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Homus de cenoura"
+            "prato": "Lentilha ao sugo"
           },
           {
             "categoria": "Acompanhamento",
@@ -783,15 +783,15 @@
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Bolo de limão* ** ***"
+            "prato": "Bolo de cenoura com calda de chocolate* ** ***"
           },
           {
             "categoria": "Fruta",
-            "prato": "Banana"
+            "prato": "Melancia"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de caju"
+            "prato": "Café / Leite * ** / Suco de cajá"
           }
         ]
       },
@@ -801,15 +801,15 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Frango guisado"
+            "prato": "Cubos de frango acebolado"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Lentilha ao sugo"
+            "prato": "Omelete de soja"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com tomate"
+            "prato": "Cuscuz com ovo"
           },
           {
             "categoria": "Acompanhamento",
@@ -817,11 +817,11 @@
           },
           {
             "categoria": "Fruta",
-            "prato": "Melão"
+            "prato": "Mamão"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de acerola"
+            "prato": "Café / Leite * ** / Suco de goiaba"
           }
         ]
       },
@@ -831,15 +831,15 @@
         "itens": [
           {
             "categoria": "Proteína",
-            "prato": "Carne moída ao sugo"
+            "prato": "Carne de panela"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Soja refogada"
+            "prato": "Guisado de grão de bico"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com ovo"
+            "prato": "Cuscuz natalino"
           },
           {
             "categoria": "Acompanhamento",
@@ -847,11 +847,11 @@
           },
           {
             "categoria": "Fruta",
-            "prato": "Mamão"
+            "prato": "Melão"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café / Leite * ** / Suco de abacaxi"
+            "prato": "Café / Leite * ** / Suco de caju"
           }
         ]
       },
@@ -861,11 +861,11 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Strogonoff de frango* ** ***"
+            "prato": "Lasanha de frango * ** ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Isca de carne com pimentão"
+            "prato": "Assado de panela"
           },
           {
             "categoria": "Vegetariano",
@@ -897,7 +897,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de abacaxi"
+            "prato": "Suco de acerola"
           },
           {
             "categoria": "Sobremesa",
@@ -911,11 +911,11 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Frango assado ao molho de maracujá"
+            "prato": "Peixe à dorê* ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Fígado acebolado"
+            "prato": "Iscas de carne à chinesa **"
           },
           {
             "categoria": "Vegetariano",
@@ -923,7 +923,7 @@
           },
           {
             "categoria": "Salada",
-            "prato": "Mix de batatas com cenoura"
+            "prato": "Mix de batatas e cenoura"
           },
           {
             "categoria": "Acompanhamento",
@@ -939,19 +939,19 @@
           },
           {
             "categoria": "Guarnição",
-            "prato": "Macarrão ao molho pesto***"
+            "prato": "Macarrão ao molho pesto ***"
           },
           {
             "categoria": "Molho",
-            "prato": "Verde"
+            "prato": "Tártaro*"
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de caju"
+            "prato": "Suco de abacaxi"
           },
           {
             "categoria": "Sobremesa",
-            "prato": "Doce de Banana"
+            "prato": "Quebra queixo"
           }
         ]
       },
@@ -961,23 +961,23 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Cubos suino ao molho de laranja"
+            "prato": "Salpicão de frango*"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Bife de panela"
+            "prato": "Bife acebolado"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Lasanha de abobrinha com soja *"
+            "prato": "Salpicão vegetariano"
           },
           {
             "categoria": "Salada",
-            "prato": "Alface, tomate e manga"
+            "prato": "Acelga, tomate e pepino"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Arroz c/milho"
+            "prato": "Arroz à grega"
           },
           {
             "categoria": "Acompanhamento",
@@ -989,15 +989,15 @@
           },
           {
             "categoria": "Guarnição",
-            "prato": "Farofa com couve manteiga"
+            "prato": "Farofa de bacon/Farofa dourada"
           },
           {
             "categoria": "Molho",
-            "prato": "Agridoce"
+            "prato": "Verde"
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de acerola"
+            "prato": "Suco de goiaba"
           },
           {
             "categoria": "Sobremesa",
@@ -1011,19 +1011,19 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Cubos de frango ao shoyu"
+            "prato": "Lombo suíno com abacaxi"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Lasanha à bolonhesa * ***"
+            "prato": "Cubos de carne à portuguesa"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Bolinho de batata com ervilha***"
+            "prato": "Lasanha de abobrinha com soja*"
           },
           {
             "categoria": "Salada",
-            "prato": "Mix de repolhos com cenoura"
+            "prato": "Alface, cenoura e manga"
           },
           {
             "categoria": "Acompanhamento",
@@ -1031,7 +1031,7 @@
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Arroz integral c/ dueto"
+            "prato": "Arroz integral com brócolis"
           },
           {
             "categoria": "Acompanhamento",
@@ -1039,7 +1039,7 @@
           },
           {
             "categoria": "Guarnição",
-            "prato": "Macarrão ao alho e óleo***"
+            "prato": "Purê de batata doce"
           },
           {
             "categoria": "Molho",
@@ -1047,11 +1047,11 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de manga"
+            "prato": "Suco de caju"
           },
           {
             "categoria": "Sobremesa",
-            "prato": "Doce de Leite"
+            "prato": "Laranja"
           }
         ]
       },
@@ -1061,23 +1061,23 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Filé de peixe empanado ***"
+            "prato": "Pernil Natalino"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Isca de carne ao molho escuro"
+            "prato": "Isca de carne ao molho ferrugem"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Jardineira de grão de bico e lentilhas"
+            "prato": "Almôndega de soja***"
           },
           {
             "categoria": "Salada",
-            "prato": "Acelga, pepino e cenoura"
+            "prato": "Macarronese"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Arroz colorido"
+            "prato": "Arroz natalino"
           },
           {
             "categoria": "Acompanhamento",
@@ -1089,7 +1089,7 @@
           },
           {
             "categoria": "Guarnição",
-            "prato": "Quibebe"
+            "prato": "Farofa de natalina/Farofa de cebola"
           },
           {
             "categoria": "Molho",
@@ -1097,11 +1097,11 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Suco de goiaba"
+            "prato": "Suco de manga"
           },
           {
             "categoria": "Sobremesa",
-            "prato": "Laranja"
+            "prato": "Pavê de chocolate"
           }
         ]
       },
@@ -1111,15 +1111,15 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Isca de frango acebolada"
+            "prato": "Frango assado"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Cubos de carne ao molho ferrugem"
+            "prato": "Estrogonofe de carne"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Charuto de repolho com soja"
+            "prato": "Torta de legumes com ervilha* ** ***"
           },
           {
             "categoria": "Salada",
@@ -1127,7 +1127,7 @@
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Arroz doce*"
+            "prato": "Caldo de macaxeira"
           },
           {
             "categoria": "Acompanhamento",
@@ -1138,8 +1138,8 @@
             "prato": "Batata doce"
           },
           {
-            "categoria": "Guarnição",
-            "prato": "Pão***"
+            "categoria": "Pão/Torrada",
+            "prato": "Torrada***"
           },
           {
             "categoria": "Molho",
@@ -1157,43 +1157,43 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Frango crocante ***"
+            "prato": "Iscas de frango acebolada"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Cachorro quente"
+            "prato": "Torta Madalena de carne*"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Omelete de ervilhas ***"
+            "prato": "Torta Madalena de soja* **"
           },
           {
             "categoria": "Salada",
-            "prato": "Acelga, cenoura e pepino"
+            "prato": "Acelga, rúcula e tomate"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Caldo de feijão com charque/Caldo de feijão"
+            "prato": "Creme de batata com calabresa/Creme de batata"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz com tomate"
+            "prato": "Cuscuz nordestino/Cuscuz temperado"
           },
           {
             "categoria": "Acompanhamento",
             "prato": "Macaxeira"
           },
           {
-            "categoria": "Guarnição",
+            "categoria": "Pão/Torrada",
             "prato": "Torrada***"
           },
           {
             "categoria": "Molho",
-            "prato": "Mostarda*"
+            "prato": "Agridoce"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de cajá"
+            "prato": "Café/Leite* ** / Suco de goiaba"
           }
         ]
       },
@@ -1203,39 +1203,39 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Bobó de frango"
+            "prato": "Fricassê de frango*"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Iscas de carne empanadas***"
+            "prato": "Churrasco misto (iscas bovina + toscana na chapa)"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Suflê de legumes com lentilhas ***"
+            "prato": "Pizza vegetariana de soja* ***"
           },
           {
             "categoria": "Salada",
-            "prato": "Acelga, repolho e cenoura refogados"
+            "prato": "Mix de repolhos e cenoura"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Caldo de macaxeira"
+            "prato": "Mungunzá* **"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Macarrão ao molho de tomate***"
+            "prato": "Arroz com cenoura e passas"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Batata doce"
+            "prato": "Cará"
           },
           {
-            "categoria": "Guarnição",
-            "prato": "Torrada***"
+            "categoria": "Pão/Torrada",
+            "prato": "Pão***"
           },
           {
             "categoria": "Molho",
-            "prato": "Laranja"
+            "prato": "Ervas"
           },
           {
             "categoria": "Bebida",
@@ -1249,11 +1249,11 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Creme de frango * ** ***"
+            "prato": "Filé de frango à parmegiana* ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Assado de panela"
+            "prato": "Vaca atolada"
           },
           {
             "categoria": "Vegetariano",
@@ -1261,22 +1261,22 @@
           },
           {
             "categoria": "Salada",
-            "prato": "Alface, tomate e acelga"
+            "prato": "Alface, acelga e pepino"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Mungunzá * **"
+            "prato": "Arroz doce* **"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Arroz com brócolis"
+            "prato": "Macarrão ao alho e óleo***"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Batata doce"
+            "prato": "Macaxeira"
           },
           {
-            "categoria": "Guarnição",
+            "categoria": "Pão/Torrada",
             "prato": "Pão***"
           },
           {
@@ -1285,7 +1285,7 @@
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de goiaba"
+            "prato": "Café/Leite* ** / Suco de manga"
           }
         ]
       },
@@ -1295,43 +1295,43 @@
         "itens": [
           {
             "categoria": "Proteína 1",
-            "prato": "Frango xadrez"
+            "prato": "Cubos de frango crocante ***"
           },
           {
             "categoria": "Proteína 2",
-            "prato": "Escondidinho de carne moída* **"
+            "prato": "Carne de sol ao creme*"
           },
           {
             "categoria": "Vegetariano",
-            "prato": "Escondidinho de soja *"
+            "prato": "Lentilhas ao sugo"
           },
           {
             "categoria": "Salada",
-            "prato": "Batata doce, batata e abóbora"
+            "prato": "Abobrinha, beterraba e cenoura"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Sopa de legumes ***"
+            "prato": "Sopa de legumes"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cuscuz nordestino** / Cuscuz temperado"
+            "prato": "Cuscuz natalino"
           },
           {
             "categoria": "Acompanhamento",
-            "prato": "Cará"
+            "prato": "Batata doce"
           },
           {
-            "categoria": "Guarnição",
-            "prato": "Torrada***"
+            "categoria": "Pão/Torrada",
+            "prato": "Pão***"
           },
           {
             "categoria": "Molho",
-            "prato": "Agridoce"
+            "prato": "Mostarda*"
           },
           {
             "categoria": "Bebida",
-            "prato": "Café/Leite* ** / Suco de manga"
+            "prato": "Café/Leite* ** / Suco de acerola"
           }
         ]
       }
@@ -1350,12 +1350,42 @@
       "ano_fim": 2026
     },
     {
+      "dia": "04",
+      "mes": "Jan",
+      "ano": 2026,
+      "titulo": "Prazo para abertura de processo de colação de grau em gabinete para os discentes que não participarão das solenidades regulares do Período 2026.2, conforme Resolução nº 18/2017 - Conuni.",
+      "tag": "outro",
+      "dia_fim": "15",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "07",
+      "mes": "Jan",
+      "ano": 2026,
+      "titulo": "Data limite para finalizar o preenchimento da caderneta eletrônica referente ao Período 2026.2 (registro de aulas), conforme art. 5º, § 6º, da Resolução nº 16/2021 - Conuni.",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
       "dia": "17",
       "mes": "Jan",
       "ano": 2026,
       "titulo": "Feriado Municipal para o campus Senhor do Bonfim – Padroeiro de Senhor do Bonfim/BA.",
       "tag": "feriado",
       "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "25",
+      "mes": "Jan",
+      "ano": 2026,
+      "titulo": "Prazo para os discentes solicitarem reintegração ao curso para o Período 2027.1, conforme o art. 63 da Resolução nº 08/2015 – Conuni.",
+      "tag": "outro",
+      "dia_fim": "29",
       "mes_fim": null,
       "ano_fim": null
     },
@@ -1380,20 +1410,150 @@
       "ano_fim": null
     },
     {
-      "dia": "22",
+      "dia": "18",
       "mes": "Fev",
       "ano": 2026,
-      "titulo": "Prazo para abertura de processo de colação de grau em gabinete para os discentes que não participaram das solenidades regulares do Período 2026.2, conforme Resolução nº 18/2017 - Conuni.",
-      "tag": "outro",
-      "dia_fim": "03",
+      "titulo": "Preparação para a matrícula do Período 2027.1 (SIG@ indisponível).",
+      "tag": "matricula",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "19",
+      "mes": "Fev",
+      "ano": 2026,
+      "titulo": "Matrícula dos alunos veteranos para o Período 2027.1.",
+      "tag": "matricula",
+      "dia_fim": "22",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "23",
+      "mes": "Fev",
+      "ano": 2026,
+      "titulo": "Registro de matrícula exclusivamente pela SRCA (2027.1): somente disciplinas com alteração (quebra) de pré-requisito; aluno especial (disciplinas isoladas), conforme processos enviados pelos Colegiados; mobilidade acadêmica (Convênios Andifes e InterIES), conforme processos enviados pela DPEG/Proen;",
+      "tag": "matricula",
+      "dia_fim": "24",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "25",
+      "mes": "Fev",
+      "ano": 2026,
+      "titulo": "Ajuste de oferta e matrícula pelas Coordenações de Curso.",
+      "tag": "matricula",
+      "dia_fim": "26",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "27",
+      "mes": "Fev",
+      "ano": 2026,
+      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os requerimentos de matrícula com expansão de carga horária para o Período 2027.1.",
+      "tag": "matricula",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "27",
+      "mes": "Fev",
+      "ano": 2026,
+      "titulo": "Matrícula de retardatários* e Modificação/correção de matrícula pelos discentes para o Período 2027.1. *Entende-se por Matrícula de retardatários aquele momento em que os estudantes que não conseguiram fazer asua matrícula, no prazo regular,possam fazê-la. Cabe ressaltar,que neste período,os estudan",
+      "tag": "matricula",
+      "dia_fim": "02",
       "mes_fim": "Mar",
       "ano_fim": 2026
     },
     {
-      "dia": "02",
-      "mes": "Mar",
+      "dia": "27",
+      "mes": "Fev",
       "ano": 2026,
-      "titulo": "Início das aulas do Período Letivo 2026.1.",
+      "titulo": "Reabertura da caderneta eletrônica para registro de notas e faltas pendentes referentes ao Período 2026.2.",
+      "tag": "outro",
+      "dia_fim": "13",
+      "mes_fim": "Mar",
+      "ano_fim": 2026
+    },
+    {
+      "dia": "31",
+      "mes": "Dez",
+      "ano": 2026,
+      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Confraternização Universal.",
+      "tag": "feriado",
+      "dia_fim": "01",
+      "mes_fim": "Jan",
+      "ano_fim": 2027
+    },
+    {
+      "dia": "03",
+      "mes": "Jan",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes solicitarem matrícula com expansão de carga horária para o Período 2028.1 às Coordenações de Curso (o discente deve indicar o nome, o código, a turma e o colegiado ofertante da disciplina que deverá ser inserida na matrícula pela SRCA).",
+      "tag": "matricula",
+      "dia_fim": "07",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "03",
+      "mes": "Jan",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processo de colação de grau em gabinete para os discentes que não participarão das solenidades regulares do Período 2027.2, conforme Resolução nº 18/2017 - Conuni.",
+      "tag": "outro",
+      "dia_fim": "14",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "17",
+      "mes": "Jan",
+      "ano": 2027,
+      "titulo": "Feriado Municipal para o campus Senhor do Bonfim – Padroeiro de Senhor do Bonfim/BA.",
+      "tag": "feriado",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "01",
+      "mes": "Fev",
+      "ano": 2027,
+      "titulo": "Colação de Grau com solenidade dos formandos 2027.2, conforme Resolução nº 18/2017 - Conuni.",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "04",
+      "mes": "Fev",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso publicarem, na página eletrônica do curso, os Programas das Disciplinas que serão ofertadas para o período 2028.1, conforme parágrafo único do Art. 4º da Resolução nº 16/2021 - Conuni, para atendimento ao disposto no § 1º do Art. 47 da Lei nº 9.394, de 20 de",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "28",
+      "mes": "Fev",
+      "ano": 2027,
+      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Ponto Facultativo – Carnaval/Quarta-feira de Cinzas.",
+      "tag": "recesso",
+      "dia_fim": "01",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "01",
+      "mes": "Mar",
+      "ano": 2027,
+      "titulo": "Colação de grau em gabinete dos formandos 2026.2 que não participaram das solenidades regulares.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -1402,27 +1562,37 @@
     {
       "dia": "02",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Semana de acolhimento e integração dos discentes.",
+      "ano": 2027,
+      "titulo": "Colação de grau em gabinete dos formandos 2027.2 que não participaram das solenidades regulares.",
       "tag": "outro",
-      "dia_fim": "06",
+      "dia_fim": "17",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "04",
+      "dia": "03",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Registro de matrícula pela SRCA: somente disciplinas com expansão de carga horária, conforme requerimentos aprovados e encaminhados pelas Coordenações de Curso.",
+      "ano": 2027,
+      "titulo": "Registro de matrícula exclusivamente pela SRCA (2027.1): somente disciplinas com expansão de carga horária, conforme requerimentos aprovados e encaminhados pelas Coordenações de Curso.",
       "tag": "matricula",
-      "dia_fim": "05",
+      "dia_fim": "04",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "05",
+      "mes": "Mar",
+      "ano": 2027,
+      "titulo": "Ajuste de oferta e matrícula pelas Coordenações de Curso (após matrícula de retardatários e modificação de matrícula).",
+      "tag": "matricula",
+      "dia_fim": "08",
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "06",
       "mes": "Mar",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Estadual para os campi no Estado de Pernambuco – Data Magna de Pernambuco.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1430,69 +1600,59 @@
       "ano_fim": null
     },
     {
-      "dia": "06",
+      "dia": "08",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Ajuste da oferta pelas Coordenações de Curso (após matrícula de retardatários e modificação de matrícula).",
+      "ano": 2027,
+      "titulo": "Resultado das matrículas de retardatários e da modificação de matrículas realizadas pelos discentes, após as 22 horas.",
       "tag": "matricula",
-      "dia_fim": "09",
+      "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "08",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Provável início das aulas do Período Letivo 2027.1 (data a confirmar com base no cronograma do Sisu).",
+      "ano": 2027,
+      "titulo": "Início das aulas do Período Letivo 2027.1.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "09",
+      "dia": "08",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Resultado das matrículas de retardatários e modificação de matrículas realizadas pelos discentes, após as 22 horas.",
-      "tag": "matricula",
-      "dia_fim": null,
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "09",
-      "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Colação de grau em gabinete dos formandos 2025.2 que não participaram das solenidades regulares.",
+      "ano": 2027,
+      "titulo": "Semana de acolhimento e integração dos discentes.",
       "tag": "outro",
-      "dia_fim": "20",
+      "dia_fim": "12",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "10",
+      "dia": "09",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Matrículas em disciplinas com vagas ociosas pelos alunos.",
+      "ano": 2027,
+      "titulo": "Matrículas em disciplinas com vagas ociosas pelos discentes.",
       "tag": "matricula",
-      "dia_fim": "11",
+      "dia_fim": "10",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "12",
+      "dia": "11",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Ajuste da oferta pelas Coordenações de Curso (após a matrícula em vagas ociosas).",
+      "ano": 2027,
+      "titulo": "Ajuste de oferta e matrícula pelas Coordenações de Curso (após a matrícula em vagas ociosas).",
       "tag": "matricula",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "12",
+      "dia": "11",
       "mes": "Mar",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Resultado das matrículas em disciplinas com vagas ociosas, após as 22 horas.",
       "tag": "matricula",
       "dia_fim": null,
@@ -1502,77 +1662,87 @@
     {
       "dia": "12",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem matrícula extemporânea para o Período 2026.1, conforme o art. 51, § 2º, da Resolução nº 08/2015 – Conuni.",
+      "ano": 2027,
+      "titulo": "Registro de matrícula exclusivamente pela SRCA (2027.1): somente demandas de matrículas com alteração de pré-requisito e com expansão de carga horária impossibilitadas de atendimento nos prazos regulares.",
       "tag": "matricula",
-      "dia_fim": "18",
+      "dia_fim": "16",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "15",
+      "dia": "13",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Colação de grau em gabinete dos formandos 2026.2 que não participaram das solenidades regulares.",
+      "ano": 2027,
+      "titulo": "Previsão de início das aulas do Período Letivo 2028.1.",
       "tag": "outro",
-      "dia_fim": "31",
+      "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "27",
+      "dia": "24",
       "mes": "Mar",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso realizarem as matrículas extemporâneas no SIG@ para o Período 2026.1, conforme o art. 51, § 3º, da Resolução nº 08/2015 – Conuni.",
+      "ano": 2027,
+      "titulo": "Data limite para os discentes solicitarem matrícula extemporânea para o Período 2027.1, conforme o art. 51, § 2º, da Resolução nº 08/2015 – Conuni.",
       "tag": "matricula",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "02",
-      "mes": "Abr",
-      "ano": 2026,
+      "dia": "25",
+      "mes": "Mar",
+      "ano": 2027,
       "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Paixão de Cristo/Semana Santa.",
       "tag": "feriado",
-      "dia_fim": "04",
+      "dia_fim": "27",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "06",
+      "dia": "08",
       "mes": "Abr",
-      "ano": 2026,
-      "titulo": "Trancamento do período ou cancelamento de disciplinas (com ônus), referente a 2026.1.",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso realizarem matrículas extemporâneas no SIG@ para o Período 2027.1, conforme o art. 51, § 3º, da Resolução nº 08/2015 – Conuni.",
       "tag": "matricula",
-      "dia_fim": "10",
+      "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "13",
+      "dia": "12",
       "mes": "Abr",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem dispensa de disciplinas, carga horária eletiva e optativa para o Período 2026.2.",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes realizarem trancamento do período ou cancelamento de disciplinas (com ônus), referente a 2027.1.",
+      "tag": "matricula",
+      "dia_fim": "16",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "19",
+      "mes": "Abr",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes solicitarem dispensa de disciplinas, carga horária eletiva e optativa para o Período 2027.2.",
       "tag": "outro",
-      "dia_fim": "29",
+      "dia_fim": "30",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "20",
+      "dia": "21",
       "mes": "Abr",
-      "ano": 2026,
-      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Tiradentes.",
+      "ano": 2027,
+      "titulo": "Feriado Nacional – Tiradentes.",
       "tag": "feriado",
-      "dia_fim": "21",
+      "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "30",
       "mes": "Abr",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Salgueiro – Emancipação Política de Salgueiro/PE.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1582,29 +1752,29 @@
     {
       "dia": "01",
       "mes": "Mai",
-      "ano": 2026,
-      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Dia Mundial do Trabalho.",
+      "ano": 2027,
+      "titulo": "Feriado Nacional – Dia Mundial do Trabalho.",
       "tag": "feriado",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "04",
+      "dia": "03",
       "mes": "Mai",
-      "ano": 2026,
-      "titulo": "Prazo para abertura de processo de atividades complementares para registro no Período 2026.1.",
+      "ano": 2027,
+      "titulo": "Planejamento da oferta de componentes curriculares para o Período 2027.2 pelos Colegiados Acadêmicos, sendo o dia 31/05 a data limite para divulgação do planejamento.",
       "tag": "outro",
-      "dia_fim": "15",
+      "dia_fim": "14",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "18",
+      "dia": "27",
       "mes": "Mai",
-      "ano": 2026,
-      "titulo": "Prazo para abertura de processos de alteração (quebra) de pré-requisito para o Período 2026.2 pelo aluno ou pelos NDEs/Coordenações dos cursos de graduação.",
-      "tag": "outro",
+      "ano": 2027,
+      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Ponto facultativo – Corpus Christi.",
+      "tag": "recesso",
       "dia_fim": "29",
       "mes_fim": null,
       "ano_fim": null
@@ -1612,7 +1782,7 @@
     {
       "dia": "28",
       "mes": "Mai",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Senhor do Bonfim – Aniversário da cidade de Senhor do Bonfim/BA.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1622,47 +1792,27 @@
     {
       "dia": "01",
       "mes": "Jun",
-      "ano": 2026,
-      "titulo": "Planejamento da oferta de componentes curriculares para o Período 2026.2 pelos Colegiados Acadêmicos, sendo o dia 19/06 a data limite para divulgação do planejamento.",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processos de alteração (quebra) de pré-requisito para o Período 2027.2 pelo aluno ou pelos NDEs/Coordenações de Curso.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "04",
+      "dia": "01",
       "mes": "Jun",
-      "ano": 2026,
-      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Ponto facultativo – Corpus Christi.",
-      "tag": "recesso",
-      "dia_fim": "06",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "08",
-      "mes": "Jun",
-      "ano": 2026,
-      "titulo": "Prazo para solicitação de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2026.2.",
-      "tag": "matricula",
-      "dia_fim": "12",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "08",
-      "mes": "Jun",
-      "ano": 2026,
-      "titulo": "Prazo para as Coordenações de Curso instruírem os processos de alteração (quebra) de pré- requisitos para o Período 2026.2. Emissão de parecer fundamentado do docente responsável pela disciplina; emissão de parecer consubstanciado do NDE; aprovação pelo Colegiado Acadêmico e posterior envio para SRC",
+      "ano": 2027,
+      "titulo": "Oferta de componentes curriculares para o Período 2027.2 pelas Coordenações de Curso no SIG@.",
       "tag": "outro",
-      "dia_fim": "26",
+      "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "13",
       "mes": "Jun",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Salgueiro – Padroeiro de Salgueiro/PE.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1670,29 +1820,39 @@
       "ano_fim": null
     },
     {
-      "dia": "19",
+      "dia": "14",
       "mes": "Jun",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso enviarem os processos de atividades complementares para registro no Período 2026.1.",
+      "ano": 2027,
+      "titulo": "Início do prazo para preenchimento dos planos de ensino para o período 2027.2 e envio até 45 dias antes do início do período para fins de análise do NDE e posterior homologação pelo colegiado, em observância ao Art. 2º da Resolução nº 16/2021 – Conuni.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
+      "dia": "14",
+      "mes": "Jun",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processo para averbação de carga horária de atividades complementares em 2027.1 ( OBS.: esse prazo não se aplica quando a regulamentação interna do colegiado acadêmico do curso estabelecer PRAZOS SUPERIORES, portanto, o discente deve seguir o que está determinado naquele regul",
+      "tag": "outro",
+      "dia_fim": "18",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
       "dia": "23",
       "mes": "Jun",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Regional – São João.",
       "tag": "feriado",
-      "dia_fim": "24",
+      "dia_fim": "26",
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "25",
       "mes": "Jun",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Serra da Capivara – Aniversário da cidade de São Raimundo Nonato/PI.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1700,19 +1860,29 @@
       "ano_fim": null
     },
     {
-      "dia": "29",
+      "dia": "28",
       "mes": "Jun",
-      "ano": 2026,
-      "titulo": "Oferta de componentes curriculares para o Período 2026.2 pelas Coordenações de Curso no SIG@.",
-      "tag": "outro",
-      "dia_fim": "10",
+      "ano": 2027,
+      "titulo": "Prazo para solicitação de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2027.2.",
+      "tag": "matricula",
+      "dia_fim": "02",
       "mes_fim": "Jul",
-      "ano_fim": 2026
+      "ano_fim": 2027
+    },
+    {
+      "dia": "01",
+      "mes": "Jul",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de dispensa de disciplinas, carga horária eletiva e optativa para o Período 2027.2.",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
     },
     {
       "dia": "02",
       "mes": "Jul",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Estadual – Emancipação da Bahia (somente para os campi no Estado da Bahia).",
       "tag": "feriado",
       "dia_fim": null,
@@ -1720,31 +1890,31 @@
       "ano_fim": null
     },
     {
-      "dia": "06",
+      "dia": "09",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem reintegração ao curso para o Período 2026.2, conforme o art. 63 da Resolução nº 08/2015 – Conuni.",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso publicarem, na página eletrônica do curso, os Programas das Disciplinas que serão ofertadas para o período 2027.2, conforme parágrafo único do Art. 4º da Resolução nº 16/2021 - Conuni, para atendimento ao disposto no § 1º do Art. 47 da Lei nº 9.394, de 20 de",
       "tag": "outro",
-      "dia_fim": "15",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "10",
-      "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de dispensa de disciplinas; os processos de alteração (quebra) de pré-requisitos; e os processos de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2026.2.",
-      "tag": "matricula",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "10",
+      "dia": "12",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Último dia para os Colegiados divulgarem nas páginas dos cursos os programas dos cursos e demais componentes curriculares, sua duração, requisitos, qualificação dos professores, recursos disponíveis e critérios de avaliação para o Período 2026.2, na forma do § 1º do Art. 47 da Lei nº 9.394, de 20 de",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes solicitarem reintegração ao curso para o Período 2027.2, conforme o art. 63 da Resolução nº 08/2015 – Conuni.",
       "tag": "outro",
+      "dia_fim": "16",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "14",
+      "mes": "Jul",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de alteração (quebra) de pré-requisitos; e os processos de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2027.2.",
+      "tag": "matricula",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
@@ -1752,7 +1922,7 @@
     {
       "dia": "15",
       "mes": "Jul",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Juazeiro – Aniversário da cidade de Juazeiro/BA.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1760,59 +1930,49 @@
       "ano_fim": null
     },
     {
-      "dia": "18",
+      "dia": "17",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Último dia de aulas do Período 2026.1.",
+      "ano": 2027,
+      "titulo": "Último dia de aulas do Período 2027.1.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "20",
+      "dia": "19",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Início do prazo para preenchimento dos planos de ensino na caderneta eletrônica para o Período 2026.2.",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso enviarem os processos de atividades complementares para registro no Período 2027.1.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "20",
+      "dia": "19",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Exames Finais do Período 2026.1.",
+      "ano": 2027,
+      "titulo": "Exames Finais do Período 2027.1.",
       "tag": "avaliacao",
       "dia_fim": "24",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "20",
+      "dia": "26",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem matrícula com expansão de carga horária para o Período 2026.2 às Coordenações de Curso (o discente deve indicar o nome, o código, a turma e o colegiado ofertante da disciplina que deverá ser inserida na matrícula pela SRCA).",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes solicitarem matrícula com expansão de carga horária para o Período 2027.2 às Coordenações de Curso (o discente deve indicar o nome, o código, a turma e o colegiado ofertante da disciplina que deverá ser inserida na matrícula pela SRCA).",
       "tag": "matricula",
-      "dia_fim": "24",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "21",
-      "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Matrícula presencial dos estudantes do Programa PEC-G para o Período 2026.2 (entrega de documentação na SRCA).",
-      "tag": "matricula",
-      "dia_fim": "22",
+      "dia_fim": "30",
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "28",
       "mes": "Jul",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Paulo Afonso – Aniversário da cidade de Paulo Afonso/BA.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1820,10 +1980,20 @@
       "ano_fim": null
     },
     {
-      "dia": "29",
+      "dia": "28",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Último dia para lançamento das notas e faltas do Período 2026.1 pelos docentes. Data limite para finalizar preenchimento da caderneta eletrônica referente a 2026.1, conforme Resolução nº 16/2021 - Conuni.",
+      "ano": 2027,
+      "titulo": "Último dia para registro de notas e faltas do Período 2027.1 pelos docentes.",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "28",
+      "mes": "Jul",
+      "ano": 2027,
+      "titulo": "Encerramento do Período Letivo 2027.1.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -1832,9 +2002,19 @@
     {
       "dia": "29",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Encerramento do Período Letivo 2026.1.",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processo de colação de grau em gabinete para os discentes que não participarão das solenidades regulares do Período 2027.1, conforme Resolução nº 18/2017 - Conuni.",
       "tag": "outro",
+      "dia_fim": "06",
+      "mes_fim": "Ago",
+      "ano_fim": 2027
+    },
+    {
+      "dia": "29",
+      "mes": "Jul",
+      "ano": 2027,
+      "titulo": "Preparação para a matrícula do Período 2027.2 (SIG@ indisponível).",
+      "tag": "matricula",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
@@ -1842,67 +2022,47 @@
     {
       "dia": "30",
       "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Preparação para a matrícula do Período 2026.2 (SIG@ indisponível).",
+      "ano": 2027,
+      "titulo": "Matrícula dos alunos veteranos para o Período 2027.2.",
       "tag": "matricula",
-      "dia_fim": null,
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "31",
-      "mes": "Jul",
-      "ano": 2026,
-      "titulo": "Matrícula dos alunos veteranos para o Período 2026.2.",
-      "tag": "matricula",
-      "dia_fim": "03",
+      "dia_fim": "02",
       "mes_fim": "Ago",
-      "ano_fim": 2026
+      "ano_fim": 2027
     },
     {
-      "dia": "05",
-      "mes": "Set",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso realizarem as matrículas extemporâneas no SIG@ para o Período 2026.2, conforme o art. 51, § 3º, da Resolução nº 08/2015 – Conuni.",
+      "dia": "03",
+      "mes": "Ago",
+      "ano": 2027,
+      "titulo": "Registro de matrícula exclusivamente pela SRCA (2027.2): somente disciplinas com alteração (quebra) de pré-requisito; aluno especial (disciplinas isoladas), conforme processos enviados pelos",
       "tag": "matricula",
-      "dia_fim": null,
+      "dia_fim": "04",
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "07",
+      "dia": "06",
       "mes": "Set",
-      "ano": 2026,
-      "titulo": "Feriado Nacional para todos os campi – Independência do Brasil.",
+      "ano": 2027,
+      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional para todos os campi – Independência do Brasil.",
       "tag": "feriado",
-      "dia_fim": null,
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "07",
-      "mes": "Set",
-      "ano": 2026,
-      "titulo": "Trancamento do período ou cancelamento de disciplinas (com ônus), referente a 2026.2.",
-      "tag": "matricula",
-      "dia_fim": "11",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "07",
-      "mes": "Set",
-      "ano": 2026,
-      "titulo": "Prazo para abertura de processo de colação de grau em gabinete para os discentes que não participaram das solenidades regulares do Período 2026.1, conforme Resolução nº 18/2017 - Conuni.",
-      "tag": "outro",
-      "dia_fim": "16",
+      "dia_fim": "07",
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "08",
       "mes": "Set",
-      "ano": 2026,
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso realizarem matrículas extemporâneas no SIG@ para o Período 2027.2, conforme o § 3º do art. 51 da Resolução nº 08/2015 – Conuni.",
+      "tag": "matricula",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "08",
+      "mes": "Set",
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Juazeiro – Padroeira de Juazeiro/BA.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1910,10 +2070,20 @@
       "ano_fim": null
     },
     {
-      "dia": "17",
+      "dia": "13",
       "mes": "Set",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem dispensa de disciplinas, carga horária eletiva e optativa para o Período 2027.1.",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes realizarem trancamento do período ou cancelamento de disciplinas (com ônus), referente a 2027.2.",
+      "tag": "matricula",
+      "dia_fim": "17",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "20",
+      "mes": "Set",
+      "ano": 2027,
+      "titulo": "Prazo para os discentes solicitarem dispensa de disciplinas, carga horária eletiva e optativa para o Período 2028.1.",
       "tag": "outro",
       "dia_fim": "30",
       "mes_fim": null,
@@ -1922,7 +2092,7 @@
     {
       "dia": "21",
       "mes": "Set",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Petrolina – Aniversário da cidade de Petrolina/PE.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1932,8 +2102,8 @@
     {
       "dia": "01",
       "mes": "Out",
-      "ano": 2026,
-      "titulo": "Colação de grau em gabinete dos formandos 2026.1 que não participaram das solenidades regulares.",
+      "ano": 2027,
+      "titulo": "Planejamento da oferta de componentes curriculares para o Período 2028.1 pelos Colegiados Acadêmicos, sendo o dia 15/10 a data limite para divulgação do planejamento.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -1942,7 +2112,7 @@
     {
       "dia": "04",
       "mes": "Out",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Paulo Afonso – Padroeiro de Paulo Afonso/BA.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1950,19 +2120,9 @@
       "ano_fim": null
     },
     {
-      "dia": "05",
-      "mes": "Out",
-      "ano": 2026,
-      "titulo": "Prazo para abertura de processo de atividades complementares para registro no Período 2026.2.",
-      "tag": "outro",
-      "dia_fim": "16",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
       "dia": "12",
       "mes": "Out",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Nacional para todos os campi – Padroeira do Brasil.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1972,7 +2132,7 @@
     {
       "dia": "19",
       "mes": "Out",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Estadual para o campus Serra da Capivara – Constituição do Piauí.",
       "tag": "feriado",
       "dia_fim": null,
@@ -1980,30 +2140,20 @@
       "ano_fim": null
     },
     {
-      "dia": "19",
-      "mes": "Out",
-      "ano": 2026,
-      "titulo": "Prazo para abertura de processos de alteração (quebra) de pré-requisito para o Período 2027.1 pelo aluno ou pelos NDEs/Coordenações dos cursos de graduação.",
-      "tag": "outro",
-      "dia_fim": "30",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
       "dia": "28",
       "mes": "Out",
-      "ano": 2026,
-      "titulo": "Feriado Nacional para todos os campi – Dia do Servidor Público.",
+      "ano": 2027,
+      "titulo": "Feriado Nacional para todos os campi – Dia do Servidor Público (com expectativa de alteração para o dia 29/10).",
       "tag": "feriado",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "02",
+      "dia": "01",
       "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Feriado Nacional para todos os campi – Finados.",
+      "ano": 2027,
+      "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Finados.",
       "tag": "feriado",
       "dia_fim": null,
       "mes_fim": null,
@@ -2012,8 +2162,18 @@
     {
       "dia": "03",
       "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Planejamento da oferta de componentes curriculares para o Período 2027.1 pelos Colegiados Acadêmicos, sendo o dia 19/11 a data limite para divulgação do planejamento.",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processos de alteração (quebra) de pré-requisito para o Período 2028.1 pelo aluno ou pelos NDEs/Coordenações de Curso.",
+      "tag": "outro",
+      "dia_fim": "16",
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "03",
+      "mes": "Nov",
+      "ano": 2027,
+      "titulo": "Oferta de componentes curriculares para o Período 2028.1 pelas Coordenações de Curso no SIG@.",
       "tag": "outro",
       "dia_fim": "19",
       "mes_fim": null,
@@ -2022,7 +2182,7 @@
     {
       "dia": "15",
       "mes": "Nov",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Nacional para todos os campi – Proclamação da República.",
       "tag": "feriado",
       "dia_fim": null,
@@ -2030,19 +2190,19 @@
       "ano_fim": null
     },
     {
-      "dia": "18",
+      "dia": "17",
       "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Prazo para as Coordenações de Curso instruírem os processos de alteração (quebra) de pré- requisitos para o Período 2027.1. Emissão de parecer fundamentado do docente responsável pela disciplina; emissão de parecer consubstanciado do NDE; aprovação pelo Colegiado Acadêmico e posterior envio para SRC",
+      "ano": 2027,
+      "titulo": "Prazo para abertura de processo para averbação de carga horária de atividades complementares em 2027.2 ( OBS.: esse prazo não se aplica quando a regulamentação interna do colegiado acadêmico do curso estabelecer PRAZOS SUPERIORES, portanto, o discente deve seguir o que está determinado naquele regul",
       "tag": "outro",
-      "dia_fim": "11",
-      "mes_fim": "Dez",
-      "ano_fim": 2026
+      "dia_fim": "23",
+      "mes_fim": null,
+      "ano_fim": null
     },
     {
       "dia": "20",
       "mes": "Nov",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Nacional para todos os campi – Dia Nacional de Zumbi e da Consciência Negra.",
       "tag": "feriado",
       "dia_fim": null,
@@ -2050,50 +2210,30 @@
       "ano_fim": null
     },
     {
-      "dia": "23",
+      "dia": "22",
       "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Prazo para solicitação de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2027.1.",
-      "tag": "matricula",
-      "dia_fim": "27",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "24",
-      "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Scientex – Dias letivos a serem registrados no diário de classe como atividades de ensino (carga horária) aos que participarem do evento (aulas suspensas).",
-      "tag": "outro",
-      "dia_fim": "27",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "27",
-      "mes": "Nov",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso enviarem os processos de atividades complementares para registro no Período 2027.1.",
+      "ano": 2027,
+      "titulo": "Início do prazo para preenchimento dos planos de ensino para o período 2028.1 e envio até 45 dias antes do início do período para fins de análise do NDE e posterior homologação pelo colegiado, em observância ao Art. 2º da Resolução nº 16/2021 – Conuni.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
+    },
+    {
+      "dia": "29",
+      "mes": "Nov",
+      "ano": 2027,
+      "titulo": "Prazo para solicitação de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2028.1.",
+      "tag": "matricula",
+      "dia_fim": "03",
+      "mes_fim": "Dez",
+      "ano_fim": 2027
     },
     {
       "dia": "01",
       "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Oferta de componentes curriculares para o Período 2027.1 pelas Coordenações de Curso no SIG@.",
-      "tag": "outro",
-      "dia_fim": null,
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "12",
-      "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Último dia de aulas do Período 2026.2.",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de dispensa de disciplinas, carga horária eletiva e optativa para o Período 2028.1.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -2102,7 +2242,7 @@
     {
       "dia": "13",
       "mes": "Dez",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Serra da Capivara – Festividade de Santa Luzia em São Raimundo Nonato/PI",
       "tag": "feriado",
       "dia_fim": null,
@@ -2110,49 +2250,29 @@
       "ano_fim": null
     },
     {
-      "dia": "14",
+      "dia": "18",
       "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Início do prazo para preenchimento dos planos de ensino na caderneta eletrônica para o Período 2027.1.",
+      "ano": 2027,
+      "titulo": "Último dia de aulas do Período 2027.2.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
       "ano_fim": null
     },
     {
-      "dia": "14",
+      "dia": "20",
       "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Exames Finais do Período 2026.2.",
+      "ano": 2027,
+      "titulo": "Exames Finais do Período 2027.2.",
       "tag": "avaliacao",
-      "dia_fim": "18",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "14",
-      "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Prazo para os discentes solicitarem matrícula com expansão de carga horária para o Período 2027.1 às Coordenações de Curso (o discente deve indicar o nome, o código, a turma e o colegiado ofertante da disciplina que deverá ser inserida na matrícula pela SRCA).",
-      "tag": "matricula",
-      "dia_fim": "18",
-      "mes_fim": null,
-      "ano_fim": null
-    },
-    {
-      "dia": "22",
-      "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de dispensa de disciplinas; os processos de alteração (quebra) de pré-requisitos; e os processos de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2027.1.",
-      "tag": "matricula",
-      "dia_fim": null,
+      "dia_fim": "23",
       "mes_fim": null,
       "ano_fim": null
     },
     {
       "dia": "23",
       "mes": "Dez",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "Feriado Municipal para o campus Salgueiro – Aniversário da Cidade de Salgueiro/PE.",
       "tag": "feriado",
       "dia_fim": null,
@@ -2160,9 +2280,19 @@
       "ano_fim": null
     },
     {
+      "dia": "23",
+      "mes": "Dez",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso encaminharem à SRCA os processos de alteração (quebra) de pré-requisitos; e os processos de matrícula especial/disciplinas isoladas (estudantes de outras IES) para o Período 2028.1.",
+      "tag": "matricula",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
       "dia": "24",
       "mes": "Dez",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Natal.",
       "tag": "feriado",
       "dia_fim": "25",
@@ -2172,8 +2302,8 @@
     {
       "dia": "30",
       "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Último dia para lançamento das notas e faltas do Período 2026.2 pelos docentes. Data limite para finalizar preenchimento da caderneta eletrônica referente a 2026.2, conforme Resolução nº 16/2021 - Conuni.",
+      "ano": 2027,
+      "titulo": "Último dia para registro de notas e faltas do Período 2027.2 pelos docentes.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -2182,8 +2312,18 @@
     {
       "dia": "30",
       "mes": "Dez",
-      "ano": 2026,
-      "titulo": "Encerramento do Período Letivo 2026.2.",
+      "ano": 2027,
+      "titulo": "Data limite para as Coordenações de Curso enviarem os processos de atividades complementares para registro no Período 2027.2.",
+      "tag": "outro",
+      "dia_fim": null,
+      "mes_fim": null,
+      "ano_fim": null
+    },
+    {
+      "dia": "30",
+      "mes": "Dez",
+      "ano": 2027,
+      "titulo": "Encerramento do Período Letivo 2027.2.",
       "tag": "outro",
       "dia_fim": null,
       "mes_fim": null,
@@ -2192,12 +2332,12 @@
     {
       "dia": "31",
       "mes": "Dez",
-      "ano": 2026,
+      "ano": 2027,
       "titulo": "RECESSO ACADÊMICO E ADMINISTRATIVO para todos os campi – Feriado Nacional – Confraternização Universal.",
       "tag": "feriado",
       "dia_fim": "02",
       "mes_fim": "Jan",
-      "ano_fim": 2027
+      "ano_fim": 2028
     }
   ],
   "colegiado_cecomp": [
