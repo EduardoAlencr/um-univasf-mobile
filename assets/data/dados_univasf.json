@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T14:57:38",
+  "gerado_em": "2026-12-20T14:59:28",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,13 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Curso de Medicina da Univasf em Petrolina obtém Conceito 5 no Enamed pelo segundo ano consecutivo",
+      "data": "18/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/curso-de-medicina-da-univasf-em-petrolina-obtem-conceito-5-no-enamed-pelo-segundo-ano-consecutivo"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Reitor da Univasf e gestores do HU-Univasf visitam obras do novo Hospital Universitário em Paulo Afonso",
       "data": "18/12/2026",
       "resumo": "",
@@ -693,13 +700,6 @@
       "data": "26/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/i-encontro-sobre-ciencia-aberta-acontece-em-4-de-dezembro-no-campus-sede-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Candidatos da Chapa 1 ao Reitorado 2027-2031 apresentam propostas em Entrevista Pública promovida pela CEG",
-      "data": "25/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/candidatos-da-chapa-1-ao-reitorado-2027-2031apresentam-propostas-em-entrevista-publica-promovida-pela-ceg"
     }
   ],
   "ru_cardapio": {
