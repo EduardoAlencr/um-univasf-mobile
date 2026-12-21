@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-20T14:59:28",
+  "gerado_em": "2026-12-21T18:26:30",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "TRANSPORTE ESTUDANTIL – PROGRAMAÇÃO ESPECIAL | RECESSO 2026/2027",
+      "data": "21/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/21-12-2026-transporte-estudantil-2013-programacao-especial-recesso-2026-2027"
+    },
     {
       "setor": "PROAE",
       "titulo": "Serviço de almoço mantido no Campus CCA",
@@ -133,13 +140,6 @@
       "data": "27/10/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-paulo-afonso"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "19ª Scientex – Lista preliminar de solicitação de Transporte, Alojamento e de acesso ao Restaurante Universitário.",
-      "data": "27/10/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/27-10-2026-19a-scientex-2013-lista-preliminar-de-solicitacao-de-transporte-alojamento-e-de-acesso-ao-restaurante-universitario"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,13 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Docente da Univasf toma posse no Colegiado de Ciências da Educação da Academia Brasileira de Ciências, Artes, História e Literatura (Abrasci)",
+      "data": "21/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/docente-da-univasf-toma-posse-no-colegiado-de-ciencias-da-educacao-da-academia-brasileira-de-ciencias-artes-historia-e-literatura-abrasci"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Curso de Medicina da Univasf em Petrolina obtém Conceito 5 no Enamed pelo segundo ano consecutivo",
       "data": "18/12/2026",
       "resumo": "",
@@ -693,13 +700,6 @@
       "data": "26/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/19a-scientex-reune-comunidade-academica-da-univasf-em-programacao-integrada-de-ensino-pesquisa-tecnologia-e-extensao"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "I Encontro sobre Ciência Aberta acontece em 4 de dezembro no Campus Sede da Univasf",
-      "data": "26/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/i-encontro-sobre-ciencia-aberta-acontece-em-4-de-dezembro-no-campus-sede-da-univasf"
     }
   ],
   "ru_cardapio": {
@@ -4568,7 +4568,7 @@
   },
   "avisos_siga": [
     "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
-    "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 23/12/2026 - Oferta de componentes para o período 2026.1 pelas Coordenações de curso no SIG@.",
+    "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 23/12/2026 - Oferta de componentes para o período 2027.1 pelas Coordenações de curso no SIG@.",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
   "srca_contatos": [
