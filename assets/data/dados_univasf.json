@@ -1,6 +1,20 @@
 {
-  "gerado_em": "2026-12-21T18:26:30",
+  "gerado_em": "2026-12-22T16:21:19",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "22.12.2026  PROAE divulga nova convocação do Auxílio Inclusão Digital (Computadores) - Edital 03/2024",
+      "data": "22/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/22-12-2026-proae-divulga-nova-convocacao-do-auxilio-inclusao-digital-computadores-edital-03-2024"
+    },
+    {
+      "setor": "PROAE",
+      "titulo": "PROAE  DIVULGA- RESULTADO FINAL – PROCESSO SELETIVO BOLSA PERMANÊNCIA DO MEC – EDITAL PROAE Nº 05/2026",
+      "data": "22/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/22-12-2026-proa-divulga-resultado-final-2013-processo-seletivo-bolsa-permanencia-do-mec-2013-edital-proae-no-05-2026"
+    },
     {
       "setor": "PROAE",
       "titulo": "TRANSPORTE ESTUDANTIL – PROGRAMAÇÃO ESPECIAL | RECESSO 2026/2027",
@@ -126,20 +140,6 @@
       "data": "04/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-salgueiro"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "PROAE divulga Resultado Parcial do Edital nº 04/2026 – PROMISAES",
-      "data": "03/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/03-11-2026-proae-divulga-resultado-parcial-do-edital-no-04-2026-2013-promisaes"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "A Pró-Reitoria de Assistência Estudantil da Univasf divulga o Cronograma de Entrevistas Sociais do PSU 2026 – Campus PAULO AFONSO.",
-      "data": "27/10/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-paulo-afonso"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,20 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Univasf abre seleção para 40 vagas no Mestrado em Arqueologia destinadas ao público do Pronera",
+      "data": "22/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-abre-selecao-para-40-vagas-no-mestrado-em-arqueologia-destinadas-ao-publico-do-pronera"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Univasf divulga o Calendário Acadêmico 2027",
+      "data": "21/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/univasf-divulga-o-calendario-academico-2027"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Docente da Univasf toma posse no Colegiado de Ciências da Educação da Academia Brasileira de Ciências, Artes, História e Literatura (Abrasci)",
       "data": "21/12/2026",
       "resumo": "",
@@ -686,20 +700,6 @@
       "data": "27/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/4a-edicao-do-ciencia-no-parque-acontece-neste-sabado-28-no-parque-municipal-josepha-coelho"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Projeto Caramelos Univasf realiza feira de adoção de filhotes durante a 19ª Scientex",
-      "data": "27/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/projeto-caramelos-univasf-realiza-feira-de-adocao-de-filhotes-durante-a-19a-scientex"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "19ª Scientex reúne comunidade acadêmica da Univasf em programação integrada de ensino, pesquisa, tecnologia e extensão",
-      "data": "26/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/19a-scientex-reune-comunidade-academica-da-univasf-em-programacao-integrada-de-ensino-pesquisa-tecnologia-e-extensao"
     }
   ],
   "ru_cardapio": {
