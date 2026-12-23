@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T16:21:19",
+  "gerado_em": "2026-12-23T16:09:14",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,27 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Bibliotecas da Univasf terão horários especiais durante o recesso acadêmico",
+      "data": "23/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/bibliotecas-da-univasf-terao-horarios-especiais-durante-o-recesso-academico"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Professor Eduard Montgomery deixa legado de inovação na Univasf com quatro patentes concedidas pelo INPI",
+      "data": "23/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/professor-eduard-montgomery-deixa-legado-de-inovacao-na-univasf-com-quatro-patentes-concedidas-pelo-inpi"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Com novos cursos de Letras-Libras, Univasf oferta 1.830 vagas no Sisu 2027",
+      "data": "22/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/com-novos-cursos-de-letras-libras-univasf-oferta-1-830-vagas-no-sisu-2027"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Univasf abre seleção para 40 vagas no Mestrado em Arqueologia destinadas ao público do Pronera",
       "data": "22/12/2026",
       "resumo": "",
@@ -679,27 +700,6 @@
       "data": "30/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/proae-divulga-homologacao-das-inscricoes-para-selecao-do-programa-bolsa-permanencia-do-mec"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Exposição fotográfica “Nas margens do São Francisco nasceu a beleza” está em cartaz na Reitoria da Univasf",
-      "data": "30/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/exposicao-fotografica-201cnas-margens-do-sao-francisco-nasceu-a-beleza201d-esta-em-cartaz-na-reitoria-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Experiências científicas e observação astronômica serão destaques da I Mostra Didático-Científica em Senhor do Bonfim",
-      "data": "27/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/experiencias-cientificas-e-observacao-astronomica-serao-destaques-da-i-mostra-didatico-cientifica-em-senhor-do-bonfim"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "4ª edição do Ciência no Parque acontece neste sábado (28) no Parque Municipal Josepha Coelho",
-      "data": "27/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/4a-edicao-do-ciencia-no-parque-acontece-neste-sabado-28-no-parque-municipal-josepha-coelho"
     }
   ],
   "ru_cardapio": {
@@ -4567,6 +4567,7 @@
     ]
   },
   "avisos_siga": [
+    "CADERNETA ELETRÔNICA 2027.1 — - Início do prazo para preenchimento dos Planos de Ensino - 24/12/2026.",
     "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
     "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 23/12/2026 - Oferta de componentes para o período 2027.1 pelas Coordenações de curso no SIG@.",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
