@@ -1,6 +1,13 @@
 {
-  "gerado_em": "2026-12-24T16:09:03",
+  "gerado_em": "2026-12-25T16:08:48",
   "noticias_setores": [
+    {
+      "setor": "PROAE",
+      "titulo": "COMUNICADO – TRANSPORTE ESTUDANTIL",
+      "data": "23/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/proae/noticias/23-12-2026-comunicado-2013-transporte-estudantil"
+    },
     {
       "setor": "PROAE",
       "titulo": "22.12.2026  PROAE divulga nova convocação do Auxílio Inclusão Digital (Computadores) - Edital 03/2024",
@@ -133,13 +140,6 @@
       "data": "06/11/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/proae/noticias/06-11-2026-proae-univasf-divulga-resultado-final-do-promisaes-2026"
-    },
-    {
-      "setor": "PROAE",
-      "titulo": "A Pró-Reitoria de Assistência Estudantil da Univasf divulga o Cronograma de Entrevistas Sociais do PSU 2026 – Campus SALGUEIRO.",
-      "data": "04/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/proae/noticias/a-pro-reitoria-de-assistencia-estudantil-da-univasf-divulga-o-cronograma-de-entrevistas-sociais-do-psu-2026-2013-campus-salgueiro"
     },
     {
       "setor": "PROEX",
@@ -423,6 +423,20 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Um ano de conquistas, encontros e novas perspectivas para a Univasf",
+      "data": "23/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/um-ano-de-conquistas-encontros-e-novas-perspectivas-para-a-univasf"
+    },
+    {
+      "setor": "UNIVASF",
+      "titulo": "Museu de Fauna da Caatinga informa horário de funcionamento durante as festividades de fim de ano",
+      "data": "23/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/museu-de-fauna-da-caatinga-informa-horario-de-funcionamento-durante-as-festividades-de-fim-de-ano"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Bibliotecas da Univasf terão horários especiais durante o recesso acadêmico",
       "data": "23/12/2026",
       "resumo": "",
@@ -686,20 +700,6 @@
       "data": "01/12/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/beeinova-e-cemafauna-impulsionam-a-fruticultura-irrigada-com-tecnologia-de-polinizacao-de-precisao"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Comunidade acadêmica pode participar da Avaliação Institucional 2026 da Univasf",
-      "data": "30/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/comunidade-academica-pode-participar-da-avaliacao-institucional-2026-da-univasf"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Proae divulga homologação das inscrições para seleção do Programa Bolsa Permanência do MEC",
-      "data": "30/11/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/proae-divulga-homologacao-das-inscricoes-para-selecao-do-programa-bolsa-permanencia-do-mec"
     }
   ],
   "ru_cardapio": {
@@ -4569,7 +4569,6 @@
   "avisos_siga": [
     "CADERNETA ELETRÔNICA 2027.1 — - Início do prazo para preenchimento dos Planos de Ensino - 24/12/2026.",
     "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
-    "OFERTA DE COMPONENTES 2027.1 (Graduação) — - 1º a 23/12/2026 - Oferta de componentes para o período 2027.1 pelas Coordenações de curso no SIG@.",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
   "srca_contatos": [
