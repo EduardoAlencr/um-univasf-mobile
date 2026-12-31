@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T18:11:46",
+  "gerado_em": "2026-12-31T16:57:51",
   "noticias_setores": [
     {
       "setor": "PROAE",
@@ -423,6 +423,13 @@
     },
     {
       "setor": "UNIVASF",
+      "titulo": "Semana do Reitor - 1º a 30/10/2026",
+      "data": "30/12/2026",
+      "resumo": "",
+      "url": "https://portais.univasf.edu.br/noticias/semana-do-reitor-1o-a-30-10-2026"
+    },
+    {
+      "setor": "UNIVASF",
       "titulo": "Revista Dramaturgia em Foco lança último número de 2026",
       "data": "30/12/2026",
       "resumo": "",
@@ -693,13 +700,6 @@
       "data": "02/12/2026",
       "resumo": "",
       "url": "https://portais.univasf.edu.br/noticias/campus-juazeiro-reune-abertura-de-duas-exposicoes-e-lancamento-de-livros-nesta-sexta-feira-4"
-    },
-    {
-      "setor": "UNIVASF",
-      "titulo": "Univasf lança publicação com indicadores de 44 projetos que somam R$ 246 milhões em recursos externos",
-      "data": "02/12/2026",
-      "resumo": "",
-      "url": "https://portais.univasf.edu.br/noticias/univasf-lanca-publicacao-com-indicadores-de-44-projetos-que-somam-r-246-milhoes-em-recursos-externos"
     }
   ],
   "ru_cardapio": {
@@ -4568,7 +4568,6 @@
   },
   "avisos_siga": [
     "CADERNETA ELETRÔNICA 2027.1 — - Início do prazo para preenchimento dos Planos de Ensino - 24/12/2026.",
-    "ATENÇÃO: ÚLTIMO PRAZO LANÇAMENTO DE NOTAS E FALTAS 2026.2 — - 30/12/2026 - Último dia para lançamento das notas e faltas do período 2026.2",
     "BLOQUEIO DE ACESSO/SENHA BLOQUEADA — A funcionalidade ESQUECEU SUA SENHA não funciona, para DESBLOQUEIO: * se for discente, solicite ao SIC do seu campus; * se for docente/técnico, solicite à SRCA. Verifique os contatos na página da SRCA (https://portais.univasf.edu.br/srca)"
   ],
   "srca_contatos": [
